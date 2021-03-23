@@ -6,6 +6,9 @@
 ![finalized status](https://img.shields.io/badge/Status-Finalized-green)
 ![archived](https://img.shields.io/badge/Status-Archived-lightgrey)
 
+Authors: [Names of who Authored this Design Doc]
+Reviewers: [Name of who reviewed this Design Doc and when]
+
 ## Overview  
 
 High level summary describing what this design doc entails. Should inform the reader whether its useful for them or not... 3 paragraphs max
