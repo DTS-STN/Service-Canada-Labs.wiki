@@ -35,7 +35,7 @@ A description of the problem trying to be solved. This is a good place to includ
 
 What are the high level checkpoints and when do we want to achieve them 
 
-`Start Date: [ some date ] `
+`Start Date: [ some date ]`
 
 ```
 Milestone 1 - [ goal ] [date]
@@ -45,7 +45,7 @@ Milestone 2 - [ goal ] [date]
 .
 ```
 
-`End Date: [ some date ]
+`End Date: [ some date ]`
 
 ## Existing Solution 
 
