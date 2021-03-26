@@ -25,6 +25,26 @@ Here is the user story we are trying to implement:
 
 > As a user, as media, or as another public servant or civic technologist, I want to know right away when I arrive at the Alpha Site what it is, how I can use it, and why it adds value for me so that I trust I'm in the right place, and so I feel welcome to explore the site and the prototypes, and so that I'm interested in joining the user research pool. 
 
+Outlined in the user story there are several content types:
+
+1. Information sections: These can be on the usage of the site, what it consists of, who we are ect ect 
+2. Prototypes: The current active alphas that a user should be able to click on to learn more information on.
+
+These content types are not going to just consist of plain text. A user should feel welcome and enticed to explore the site and the various prototypes and thus there will be several different types of media including videos and images that need to be embedded as well to create a rich experience. 
+
+While this could definitely be achieved via categorized markdown, use of the public folder for media and static site generation in Next JS. It is not a friendly user experience for content creators which as the product grows will involve a plethora of users who may not have technical backgrounds. Furthermore, even if all users had the capability to use git, a process would need to be designed for review and deployment of content which is prone to errors. Hard-coding is also not an option as the development team cannot feasibly field a large volume of change requests for content nor should they. The users writing content should own that content meaning they should be able to edit, create and review their content on their own.
+
+The solution to this is to use a Content Management System (CMS). If you are unfamiliar as to what a CMS is, a simple google search should satisfy your understanding. Essentially however, it is a system that stores and serves content and usually includes useful modules such permissions that give various users with different roles capabilities related to the management and creation of content. 
+
+Our chosen CMS is Strapi CMS. Strapi CMS is a headless CMS meaning it does not come with an included front end to display content. It consists of two components.
+
+1. Admin UI: An authenticated UI which allows for the creation, editing and management of content, content types, and media 
+2. API: RESTfull API that allows the retrieval and management of content and media through any client applications that can interact with the API
+
+While there is a plethora of CMS solutions out there that perform much of the same function as Strapi, we found Strapi to be the most flexible solution. You can find a full comparison of Strapi and various other CMS solutions here [
+
+
+
 A description of the problem trying to be solved. This is a good place to include the related user story and explain why this solution is necessary
 
 ## Goals and Non-Goals 
