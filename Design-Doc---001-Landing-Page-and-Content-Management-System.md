@@ -93,24 +93,66 @@ This section is not applicable as there is no existing solution
 
 ## Proposed Solution 
 
-[TODO]
+### Summary 
+
+In summary the proposed solution is to deploy strapi to Azure App service in the BDM subscription creating a development and production environment. We will be using a managed PostgreSQL database as well as Azure Blob Storage for uploaded media. For the SMTP service we will configure a [GC Notify account](https://notification.canada.ca/).
 
 ![cms architecture](./images/design-doc-001/cms-architecture.png)
 
-Technical Architecture section... describe in technical details the new solution and how it will solve the outline problems. Be detailed here... diagrams are always an asset. A developer should be able to read this section and understand what they need to do while you not being there
+### Content Type Creation
+
+To create our content types strapi provides a content type editor in the admin UI. By default this is disabled in production. The reason for this being is that creating content types does two things
+
+1. Alters the database schema either creating or modifying tables with new fields according to what you have defined
+2. Creates files to configure the API on the new routes for the content types. This requires the application to restart as the configuration needs to be loaded into memory.
+
+![files created for content type](./images/design-doc-001/files-created-for-content-type.png)
+
+This would be fine with a single instance of the API however, as we plan to scale whereby we have multiple load balanced instances....It will not be possible to change content types on the fly in production.
+
+Furthermore as we will be deploying strapi from source ( repo hosted in GitHub ) it will cause a drift between local development and deployed environments.
+
+The strategy hence is to use the Admin UI locally to create content types and then commit and deploy the resulting created files to the environments. When strapi starts up it compares the configurations and the schema in the Postgres DB, any migrations of the schema against the generated configurations will then be performed automatically. It is however important to note that some migrations may have to be done manually depending on the changes (i.e. adding a new field that is required). Thus for every PR with content type changes we will need to evaluate migration to ensure nothing breaks.
+
+### English French 
+
+While we can create relational fields to link english and french content, the more simple approuch is just to have a duality of english and french fields and thus this approuch will be taken.
+
+### Admin UI
+
+The Admin UI is a react application that can be modified and should be deployed seperately from the API.
+
+### Storage of Media
+
+Strapi comes with a built in media library tool to manage media. By default, strapi stores any uploaded files to the filesystem and retrieves it from there when requested. 
+
+Again this would we fine if we plan on having one instance however, we want a scalable solution. Thus, we can modify strapi to use external storage for media, thus making the API instance ephemeral ( stateless ), making it trivial to spin up new instances and scale.
+
+We are required to use the BDM azure subscription and thus the proposed solution is to use an Azure Blob Storage service ( similar to an S3 bucket on AWS ) to store and server media. 
+
+In strapi we can configure this by using [upload providors](https://strapi.io/documentation/developer-docs/latest/development/plugins/upload.html#using-a-provider). While there is not an official Azure Blob Storage providor there is a community created package that can be used [strapi-provider-upload-azure-storage](https://www.npmjs.com/package/strapi-provider-upload-azure-storage). Alternatively it is trivial to create our own by following the strapi and azure documentation.
+
+
+## Roles and Publish Flow
+
+Strapi provides fine grained RBAC controls and a built in publishing flow that involves draft --> published. We can configure roles to have permissions to specifically be able to create drafts or be able to review and publish those drafts.
+
+We can either configure each individual strapi instance with the respective permissions. Or we can use the [boostrap function](https://strapi.io/documentation/developer-docs/latest/setup-deployment-guides/configurations.html#functions) as can be seen in [this stack overflow post](https://stackoverflow.com/questions/57106760/bootstraping-new-strapi-role-permissions) to automatically create roles for every instance on start up. This is the ideal case as it ensures all the permissions, locally or in any environment are the same.
+
 
 ## Testability, Monitoring and Alerting 
 
-How will this solution be tested, once in production how will things be supported and how alerts will be sent out when things go wrong
+Since we are using managed services, these come in with built it monitoring and alerting that at maximum just need to be altered slightly to our needs. For testing we will have a dev environment where we can test flows. In the future we can look at automated tests however for the current use case this is unnessecary 
 
 ## Additional Impacts
- 
-examples:
-* Will this require an increase resources ( Devs, DevOps ect )
-* Any security implications ? 
-* Does this need to be communicated in any way to effected stakeholders ? 
+
+* SRE will need to provide us with two additional app service environments as well as two seperate managed Postgres databases and Azure Blob Storage accounts in the BDM subscription for strapi
+* Work needs to be done with content designers to get content types 
 
 
 ## Open Questions 
 
-Any open questions that can't be currently addressed
+* What permissions and roles do we currently need? 
+* What content types do we need to create and what fields should they have ? 
+* How important is it that the Admin UI is fully bilingual
+* BDM app service environments 
