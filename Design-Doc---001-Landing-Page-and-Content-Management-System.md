@@ -133,7 +133,7 @@ We are required to use the BDM azure subscription and thus the proposed solution
 In strapi we can configure this by using [upload providors](https://strapi.io/documentation/developer-docs/latest/development/plugins/upload.html#using-a-provider). While there is not an official Azure Blob Storage providor there is a community created package that can be used [strapi-provider-upload-azure-storage](https://www.npmjs.com/package/strapi-provider-upload-azure-storage). Alternatively it is trivial to create our own by following the strapi and azure documentation.
 
 
-## Roles and Publish Flow
+### Roles and Publish Flow
 
 Strapi provides fine grained RBAC controls and a built in publishing flow that involves draft --> published. We can configure roles to have permissions to specifically be able to create drafts or be able to review and publish those drafts.
 
