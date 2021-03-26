@@ -41,7 +41,9 @@ Our chosen CMS is Strapi CMS. Strapi CMS is a headless CMS meaning it does not c
 1. Admin UI: An authenticated UI which allows for the creation, editing and management of content, content types, and media 
 2. API: RESTfull API that allows the retrieval and management of content and media through any client applications that can interact with the API
 
-While there is a plethora of CMS solutions out there that perform much of the same function as Strapi, we found Strapi to be the most flexible solution. You can find a full comparison of Strapi and various other CMS solutions here [
+While there is a plethora of CMS solutions out there that perform much of the same function as Strapi, we found Strapi to be the most flexible solution. You can find a full comparison of Strapi and various other CMS solutions [here](https://confluence.dts-stn.com/pages/viewpage.action?spaceKey=MTS&title=CMS+Bake-off+Findings) note you'll need access to confluence to see this document. 
+
+The strength of strapi is outlined by its concept of content types 
 
 
 
