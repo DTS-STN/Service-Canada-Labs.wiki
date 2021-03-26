@@ -36,7 +36,7 @@ While this could definitely be achieved via categorized markdown, use of the pub
 
 The solution to this is to use a Content Management System (CMS). If you are unfamiliar as to what a CMS is, a simple google search should satisfy your understanding. Essentially however, it is a system that stores and serves content and usually includes useful modules such permissions that give various users with different roles capabilities related to the management and creation of content. 
 
-Our chosen CMS is Strapi CMS. Strapi CMS is a headless CMS meaning it does not come with an included front end to display content. It consists of two components.
+Our chosen CMS is Strapi CMS. Strapi CMS is a headless meaning it does not come with an included front end to display content. It consists of two components.
 
 1. Admin UI: An authenticated UI which allows for the creation, editing and management of content, content types, and media 
 2. API: RESTfull API that allows the retrieval and management of content and media through any client applications that can interact with the API
@@ -45,25 +45,33 @@ While there is a plethora of CMS solutions out there that perform much of the sa
 
 The strength of strapi is outlined by its concept of content types 
 
-![various different elements on the home page that can be represented in strapi](./images/content-types.png)
+![various different elements on the home page that can be represented in strapi](./images/design-doc-001/content-types.png)
 
+This is taken from the Alpha Site mockups which can be found [here](https://wireframepro.mockflow.com/view/Mda3da2799d9ded7c548afa949aa158261615481991363#/page/D948034d03ff2cd1ee3c09b7e0c5cc74f)
 
+As we can see there is varying elements on the page. Strapi allows us to represent these elements in the form of content types. The admin UI provides an editor in which we are able select from a wide variety of different fields to create the content type including rich text, image fields, JSON ect ect. A full list of strapi fields can be found [here](https://strapi.io/documentation/user-docs/latest/content-manager/writing-content.html#filling-up-fields). Once the content type is created, strapi automatically creates and editor for the specific content type a user can fill the fields in and an API endpoint is automatically created to retrieve and manage content type enteries. This is perfect for our usecase and means that all content on the page can be fully dynamic.
 
-A description of the problem trying to be solved. This is a good place to include the related user story and explain why this solution is necessary
+Since we are free to create whatever fields in our content types. Relating French and English content to comply with the official languages act also becomes simple. There are several approuches which will be discussed in the Proposed Solution section.
+
+Strapi also supports relational fields allowing us to link various content pieces together. This is vital for content designers to be able to develop a content architecture that provides the best user experience.
+
 
 ## Goals and Non-Goals 
 
 ### Goals 
 
-* describe the desired user impacts of the solution and what you want it to achieve from different user perspectives
-* describe how you will measure success
+* Provide a simple to use UI for content creators to manage content and upload associated media
+* Provide a simple to consume RESTful API so that client applications can consume and manage content ( Next JS front end application )
+* Provide a central location to upload and manage media including PDFs, images of various formats, and videos.
 
 ### Non-Goals 
 
-* describe what this solution is not trying to achieve and what will not be fixed or implemented by this solution 
-
+* Content Design.... that is left to the product owner to decide and tell us how to implement
+* Any sort of interactive functionality that does not have to do with serving and managing content ( signing up for prototypes, creating a user profile ect ect )
 
 ## Milestones 
+
+[TODO]
 
 What are the high level checkpoints and when do we want to achieve them 
 
@@ -81,9 +89,13 @@ Milestone 2 - [ goal ] [date]
 
 ## Existing Solution 
 
-If there is an existing solution what is it, why does it need to be changed ( maybe illustrate problems through a diagram ) ... link to the old design doc if necessary 
+This section is not applicable as there is no existing solution
 
 ## Proposed Solution 
+
+[TODO]
+
+![cms architecture](./images/design-doc-001/cms-architecture.png)
 
 Technical Architecture section... describe in technical details the new solution and how it will solve the outline problems. Be detailed here... diagrams are always an asset. A developer should be able to read this section and understand what they need to do while you not being there
 
