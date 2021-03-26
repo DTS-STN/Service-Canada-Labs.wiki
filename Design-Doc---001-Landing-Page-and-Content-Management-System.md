@@ -45,6 +45,8 @@ While there is a plethora of CMS solutions out there that perform much of the sa
 
 The strength of strapi is outlined by its concept of content types 
 
+[various different elements on the home page that can be represented in strapi](./images/content-types.pngß)
+
 
 
 A description of the problem trying to be solved. This is a good place to include the related user story and explain why this solution is necessary
