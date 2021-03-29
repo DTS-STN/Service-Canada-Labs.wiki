@@ -141,6 +141,8 @@ In strapi we can configure this by using [upload providors](https://strapi.io/do
 
 Strapi provides fine grained RBAC controls and a built in publishing flow that involves draft --> published. We can configure roles to have permissions to specifically be able to create drafts or be able to review and publish those drafts.
 
+Specific fine grain controls are not needed. Previewing drafts will be down the road
+
 We can either configure each individual strapi instance with the respective permissions. Or we can use the [boostrap function](https://strapi.io/documentation/developer-docs/latest/setup-deployment-guides/configurations.html#functions) as can be seen in [this stack overflow post](https://stackoverflow.com/questions/57106760/bootstraping-new-strapi-role-permissions) to automatically create roles for every instance on start up. This is the ideal case as it ensures all the permissions, locally or in any environment are the same.
 
 
