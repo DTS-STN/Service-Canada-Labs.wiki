@@ -159,10 +159,17 @@ Since we are using managed services, these come in with built it monitoring and 
 ## Open Questions 
 
 * What permissions and roles do we currently need?
-We do not need any specific permissions... This will be needed after the june/july release 
-* What content types do we need to create and what fields should they have ? 
-Work with steph to define as best as possible 
+
+We do not need any specific permissions... This will be needed after the june/july release
+
+* What content types do we need to create and what fields should they have ?
+
+Work with steph to define as best as possible
+
 * How important is it that the Admin UI is fully bilingual
+
 It is not a high priority
+
 * BDM app service environments
+
 Working with SRE to define
