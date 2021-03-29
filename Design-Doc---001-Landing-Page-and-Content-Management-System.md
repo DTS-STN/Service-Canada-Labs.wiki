@@ -114,9 +114,13 @@ Furthermore as we will be deploying strapi from source ( repo hosted in GitHub )
 
 The strategy hence is to use the Admin UI locally to create content types and then commit and deploy the resulting created files to the environments. When strapi starts up it compares the configurations and the schema in the Postgres DB, any migrations of the schema against the generated configurations will then be performed automatically. It is however important to note that some migrations may have to be done manually depending on the changes (i.e. adding a new field that is required). Thus for every PR with content type changes we will need to evaluate migration to ensure nothing breaks.
 
+We're keeping content types simple. Anything to do with styling or position will be done in the client side.
+
 ### English French 
 
 While we can create relational fields to link english and french content, the more simple approuch is just to have a duality of english and french fields and thus this approuch will be taken.
+
+The approach we're taking is to have English and French fields within the same content type. This will not allow simultaneous editing by two editors.
 
 ### Admin UI
 
