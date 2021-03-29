@@ -8,7 +8,7 @@ status of design doc:
 
 Authors: Omar Nasr
 
-Reviewers: TBD
+Reviewers: Jordan Wills, Ephraim Assi, Kevin Nghiem, Paul Craig, Xiaopu Fung
 
 ## Overview
 
