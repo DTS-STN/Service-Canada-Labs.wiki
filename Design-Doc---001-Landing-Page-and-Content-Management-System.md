@@ -76,11 +76,8 @@ What are the high level checkpoints and when do we want to achieve them
 `Start Date: [ some date ]`
 
 ```
-Milestone 1 - [ goal ] [date]
-Milestone 2 - [ goal ] [date]
-.
-.
-.
+Getting Strapi Deployed - Get Strapi up and running on our BDM subscription with prod and dev environment 14/04/2020
+Develop Content Types - Develop our content types and deploy to our environments - undetermined for now
 ```
 
 `End Date: [ some date ]`
