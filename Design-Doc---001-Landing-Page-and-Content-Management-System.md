@@ -73,14 +73,14 @@ Strapi also supports relational fields allowing us to link various content piece
 
 What are the high level checkpoints and when do we want to achieve them 
 
-`Start Date: [ some date ]`
+`Start Date: 03/04/2020`
 
 ```
 Getting Strapi Deployed - Get Strapi up and running on our BDM subscription with prod and dev environment 14/04/2020
 Develop Content Types - Develop our content types and deploy to our environments - undetermined for now
 ```
 
-`End Date: [ some date ]`
+`End Date: undetermined`
 
 ## Existing Solution 
 
