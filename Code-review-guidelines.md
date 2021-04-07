@@ -1,6 +1,4 @@
-# Code review guidelines
-
-While solipsism is an interesting philosophical tributary, it’s not a very good way to write long-term maintained software. In general [we work in teams at CDS](https://github.com/cds-snc/cra-claim-tax-benefits/blob/main/docs/DEVELOPMENT-WORKFLOW.md), so we require mandatory code reviews before merging any Pull Request.
+While solipsism is an interesting philosophical tributary, it’s not a very good way to write long-term maintained software. In general we work in teams at DECD, so we require code reviews before merging any Pull Request.
 
 Just like how all the fun and cool code we love to write often comes down to subjective, individual decisions, the practice of reviewing code is pretty subjective as well — different individuals will do different reviews.
 
@@ -10,7 +8,6 @@ While recognizing this, here are a list of considerations to keep in mind when d
 
 - [Be nice](https://qz.com/work/625870/after-years-of-intensive-analysis-google-discovers-the-key-to-good-teamwork-is-being-nice/)
   - If you’re not sure how someone wants their code reviewed or how they prefer to receive feedback, talk to them beforehand
-  - read the CDS [Code of Conduct](https://github.com/cds-snc/.github/blob/master/CODE_OF_CONDUCT.md)
 - Point out when something is particularly good or clever
   - Reviews often focus on negative things so highlight good things as well when you see them
 - Be explicit with feedback
@@ -27,7 +24,6 @@ While recognizing this, here are a list of considerations to keep in mind when d
 ## Principles for reviewees
 
 - Also [be nice](https://qz.com/work/625870/after-years-of-intensive-analysis-google-discovers-the-key-to-good-teamwork-is-being-nice/)
-  - also read the CDS [Code of Conduct](https://github.com/cds-snc/.github/blob/master/CODE_OF_CONDUCT.md)
 - Use the title and description to add all the necessary context
   - The PR will serve as a record of the change into the future, so it’s okay to spend time on it
   - Screenshots and gifs are welcome
@@ -76,7 +72,7 @@ While recognizing this, here are a list of considerations to keep in mind when d
   - Run the code and try to cause errors
 - Are potential errors being caught and logged?
 - Are third-party utilities are used which may return errors?
-- Is any unusual behavior or edge-case handling described?
+- Is any unusual behaviour or edge-case handling described?
 
 ### Tests
 
