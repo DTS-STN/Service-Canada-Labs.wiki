@@ -56,8 +56,6 @@ Because the index page is not dynamically generated based on data we will be get
 
 ## Testability, Monitoring and Alerting 
 
-Unit tests that check for locale and content changes.
-
 e2e tests that ensure that when changing locales, navigation to locale sub-routes is reflected in the URL as well as page content.
 
 ## Open Questions 
