@@ -16,7 +16,7 @@ When integrated with a package like [next-rosetta](https://github.com/flayyer/ne
 
 ## Context
 
-One of the requirements for federal government websites is that they are available fully in both English and French along with URLs that reflect the locale be it FR or EN. We need a solution that allows us to relatively easily manage the translation of content as well as reflecting the current locale in the URL. Currently we have one page, our homepage, whose URL is the root domain of the website. How do we specify the locale in the URL and how do we translate content for this page?
+One of the requirements for federal government websites is that they are available fully in both English and French along with URLs that reflect the locale, be it FR or EN. We need a solution that allows us to relatively easily manage the translation of content as well as reflecting the current locale in the URL. Currently we have one page, our homepage, whose URL is the root domain of the website. How do we specify the locale in the URL and how do we translate content for this page?
 
 
 ## Goals and Non-Goals 
