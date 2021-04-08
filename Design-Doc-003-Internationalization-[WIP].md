@@ -46,7 +46,7 @@ Milestone 2 - [ goal ] [date]
 
 ## Existing Solution 
 
-There is no existing solution within the gov for our toolchain.
+There is no existing solution.
 
 ## Proposed Solution 
 
