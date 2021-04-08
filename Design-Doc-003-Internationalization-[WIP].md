@@ -11,7 +11,7 @@ Reviewers: Paul Craig, Ephraim Assi, Kevin Ngheim, Benoit Cloutier
 
 To develop and build the Alpha Site, we are using NextJS which supports [Internationalized Routing](https://nextjs.org/docs/advanced-features/i18n-routing). This automatically handles routing to a sub-path that reflects the currently selected locale for a given page while ensuring the application is aware of that locale. 
 
-When integrated with a package like [next-rosetta](https://github.com/flayyer/next-rosetta), you can additionally translate the content of a page or the content of props passed into child components whenever the locale is switched by using an import of local JSON or alternatively fetching from an API in the `getStaticProps` for a given page. For the Alpha Site we have chosen to use local JSON as a starting point for our implementation of i18n.
+When integrated with a package like [next-rosetta](https://github.com/flayyer/next-rosetta), you can additionally translate the content of a page or the content of props passed into child components whenever the locale is switched by using an import of local JSON or alternatively fetching from an API in the `getStaticProps` for a given page. For the Alpha Site we have chosen to use local JSON as a starting point for our implementation of i18n on the homepage.
 
 
 ## Context
