@@ -70,7 +70,7 @@ We have two main options
 
 1) Build an API and UI applications to collect submissions from form and display feedback to admin users ( aka developers, product owner ect )
 
-2) Use a generic inbox and send an email using the [GC Notify Service](https://notification.canada.ca/) with the form fields on form submission
+2) Use a generic inbox and send an email using the [GC Notify Service](https://notification.canada.ca/) along with a Next JS API route to collect submissions from the report a problem form
 
 Option 1 would require a lot of effort since we would first need to build an API, secure it with some sort of authentication system and also a UI application to display and provides a means to search the information. This offers little return when compared to option 2
 
@@ -79,23 +79,56 @@ Option 2 is ideal as it requires much less effort and by virtue of using a gener
 ![report a problem architecture](./images/design-doc-002/report-a-problem-architecture.png)
 
 
+### GC Notify 
+
+GC Notify is a SaaS service that provides an [API](https://documentation.notification.canada.ca/en/send.html) that allows you to submit data and specify an email template from which the data is used to fill out to send an email to a specific address.
+
+An alpha site application has already been set up on notify
+
+![alpha site application dahsboard](./images/design-doc-002/alpha-site-notify-account.png)
+
+An email template would need to be created with the content and fields that we want filled out using the [notify format](https://notification.canada.ca/templates)
+
+![notify email template](./images/design-doc-002/notify-email-template.png)
+
+
+### Next JS 
+
+[Next JS provides a mechanism to build API routes](https://nextjs.org/docs/api-routes/introduction) using the underlying node HTTP server. So, this would involve building a route under `/pages/api/` that would take data from the form submission (POST request) and then call the GC Notify api with the specific template and data in the form submission.
+
+On the react/client side of things a form would be set up with the action being the path of the api route such as when the submit button is clicked the browser sends a POST request to our API with the form data.
+
+```html
+<form id="report-a-problem" action="/api/report-a-problem" method="POST">
+    <!--hidden input to denote the language of the submission-->
+    <input type="hidden" id="language" value="en">
+    <label for="something-is-broken">Something is broken</label>
+    <input id="something-is-broken" value="something is broken" type="checkbox"/>
+    <!-- more fields -->
+    <button type="submit">
+</form>
+```
+
+on submission, the form would show a thank you message in the language of the user (english/french)
+
+![thank you message after report a problem form submission ](./images/design-doc-002/form-submission.png)
 
 
 ## Testability, Monitoring and Alerting 
 
-How will this solution be tested, once in production how will things be supported and how alerts will be sent out when things go wrong
+Unit testing and cypress end to end test will be written to make sure the entire flow works. Built in app service logging features will be used to monitor and alert should there be errors or issues in the Next JS API. 
 
 ## Additional Impacts
  
-examples:
-* Will this require an increase resources ( Devs, DevOps ect )
-* Any security implications ? 
-* Does this need to be communicated in any way to effected stakeholders ? 
+* Form could be abused providing a vector for spam attack from malicious actors or bots.
+* Personally Identifiable Information could be entered on accident by unassuming users which could result in a personal information breach
+* Logging setup in app service needs to be investigated to provide alerts on logging of error messages to console. 
 
 
 ## Open Questions 
 
-Any open questions that can't be currently addressed
+* How do we handle PII? There are many different options, we could come up with some regex to detect emails, phone numbers, SINs ect and prevent the user from submitting on the client side. This can also be done server side however, there is no concrete method on handling this.
+* How do we incorporate spam prevention? Do we incorporate a captcha ? Rate limit the API ? ect ect
 
 
  
