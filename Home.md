@@ -16,10 +16,10 @@ The Alpha Site is a product being built by the Digital Excellence and Client Dat
 
 ## Design Documents 
 
-| Design Doc #  | Design Doc Name                            | Design Doc Status                                                        |   
-|---------------|--------------------------------------------|--------------------------------------------------------------------------|
-|  001          | Landing Page and Content Management System | ![finalized status](https://img.shields.io/badge/Status-Finalized-green) |
-
+| Design Doc #  | Design Doc Name                            | Design Doc Status                                                            |   
+|---------------|--------------------------------------------|------------------------------------------------------------------------------|
+|  001          | Landing Page and Content Management System | ![finalized status](https://img.shields.io/badge/Status-Finalized-green)     |
+|  002          | Report a Problem                           | ![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow)|
 
 ## Repositories
 
