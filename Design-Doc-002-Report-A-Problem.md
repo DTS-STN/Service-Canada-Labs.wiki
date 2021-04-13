@@ -2,9 +2,9 @@
 
 status of design doc:
 
-![draft status](https://img.shields.io/badge/Status-Draft-red)
-<!--![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow)
-![finalized status](https://img.shields.io/badge/Status-Finalized-green)
+<!-- ![draft status](https://img.shields.io/badge/Status-Draft-red) -->
+![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow)
+<!--![finalized status](https://img.shields.io/badge/Status-Finalized-green)
 ![archived](https://img.shields.io/badge/Status-Archived-lightgrey) -->
 
 Authors: Omar Nasr
@@ -108,6 +108,10 @@ On the react/client side of things a form would be set up with the action being 
     <button type="submit">
 </form>
 ```
+
+When a checkbox is clicked a related text field appears under it to provide more detail.
+
+![report a problem is checked](./images/design-doc-002/report-a-problem-checked.png)
 
 on submission, the form would show a thank you message in the language of the user (english/french)
 
