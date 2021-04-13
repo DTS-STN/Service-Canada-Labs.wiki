@@ -1,4 +1,4 @@
-# Internationalization
+# Internationalization Static Pages
 
 status of design doc:
 
