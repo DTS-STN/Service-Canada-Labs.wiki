@@ -24,6 +24,7 @@ The Alpha Site is a product being built by the Digital Excellence and Client Dat
 
 ## Repositories
 
-| Repository Name           | Repository Link  🔗                   | Repository Description                    |
-|---------------------------|---------------------------------------|-------------------------------------------|
-| Alpha-Site                | https://github.com/DTS-STN/Alpha-Site | Next JS front end application             |
+| Repository Name           | Repository Link  🔗                       | Repository Description                    |
+|---------------------------|-------------------------------------------|-------------------------------------------|
+| Alpha-Site                | https://github.com/DTS-STN/Alpha-Site     | Next JS front end application             |
+| Alpha-Site-CMS            | https://github.com/DTS-STN/Alpha-Site-CMS | Strapi CMS application                    |
