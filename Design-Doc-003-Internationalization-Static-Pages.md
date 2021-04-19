@@ -1,6 +1,7 @@
-# Internationalization
+# Internationalization Static Pages
 
 status of design doc:
+
 ![draft status](https://img.shields.io/badge/Status-Draft-red)
 
 Authors: Jordan Willis, Omar Nasr
@@ -11,7 +12,7 @@ Reviewers: Paul Craig, Ephraim Assi, Kevin Ngheim, Benoit Cloutier
 
 To develop and build the Alpha Site, we are using NextJS which supports [Internationalized Routing](https://nextjs.org/docs/advanced-features/i18n-routing). This automatically handles routing to a [sub-path](https://nextjs.org/docs/advanced-features/i18n-routing#sub-path-routing) that reflects the currently selected locale for a given page while ensuring the application is aware of that locale. 
 
-When integrated with a package like [next-rosetta](https://github.com/flayyer/next-rosetta), you can additionally translate the content of a page or the content of props passed into child components whenever the locale is switched by using an import of local JS/JSON file or alternatively fetching from an API in the `getStaticProps` for a given page. For the Alpha Site we have chosen to use local JS files as a starting point for our implementation of i18n on the homepage.
+When integrated with a package like [next-i18next](https://github.com/isaachinman/next-i18next), you can additionally translate the content of a page or the content of props passed into child components whenever the locale is switched by using an import of local JS/JSON file in the `getStaticProps` for a given page. For the Alpha Site we have chosen to use local JS files as a starting point for our implementation of i18n on the homepage.
 
 
 ## Context
@@ -52,7 +53,7 @@ There is no existing solution.
 
 The proposed solution here only pertains to implementing i18n for the index.js, root, or homepage of the Alpha Site. As previously mentioned, NextJS supports [Internationalized Routing](https://nextjs.org/docs/advanced-features/i18n-routing). This piece gives us a way for the website to automatically detect the locale of the user using the `Accept-Language-Headers` and navigate to the appropriate locale-specific route, while ensuring that the entire application is aware of the current locale through context. [Locale can be switched using a next/link component and passing in the desired locale as a prop.](https://nextjs.org/docs/advanced-features/i18n-routing#transition-between-locales) This is a good start but does not address how to translate content on the page.
 
-Because the index page is not dynamically generated based on data we will be getting from Strapi, we can use [next-rosetta](https://github.com/flayyer/next-rosetta) to load the translations locally, or from an API (be it Strapi or something else). In this case, the proposal is to use local files for the time being until we have an API to get that content remotely. As can be seen in the documentation for [next-rosetta](https://github.com/flayyer/next-rosetta); when the pages are generated, `getStaticProps` goes through the locales declared in `next.config`, imports the appropriate JS/JSON for the locale and the page is built using the locale-specific values from that JS/JSON.
+Because the index page is not dynamically generated based on data we will be getting from Strapi, we can use [next-i18next](https://github.com/isaachinman/next-i18next) to load the translations locally. In this case, the proposal is to use local files for the time being until we have an API to get that content remotely. As can be seen in the documentation for [next-i18next](https://github.com/isaachinman/next-i18next); when the pages are generated, `getStaticProps` goes through the locales declared in `next.config`, imports the appropriate JS/JSON for the locale and the page is built using the locale-specific values from that JS/JSON.
 
 ## Testability, Monitoring and Alerting 
 
