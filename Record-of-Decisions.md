@@ -1,3 +1,7 @@
+## [Report a Problem Widget] [April 19, 2021]
+
+* Product Owner, Designs and Tech Leads decided to use free-text fields for the Report a Problem widget in line with Canada.ca standard to allow users to identify their issue from a series of check boxes, and to add more details about the issue to give the product team more information to help resolve the problem. 
+
 ## [Personal Information Disposal] [April 19, 2021]
 
 * Product Owner, Tech Leads and Design Lead decided to use a database in the Cloud for collection of personal information for the user pool, and an automated self-serve approach to disposal of personal information if a user wishes to withdraw their participation and data from the user pool. 
