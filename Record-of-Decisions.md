@@ -1,6 +1,7 @@
 ## [Report a Problem Widget] [April 19, 2021]
 
 * Product Owner, Designs and Tech Leads decided to use free-text fields for the Report a Problem widget in line with Canada.ca standard to allow users to identify their issue from a series of check boxes, and to add more details about the issue to give the product team more information to help resolve the problem. 
+https://design.canada.ca/common-design-patterns/report-problem.html
 
 ## [Personal Information Disposal] [April 19, 2021]
 
