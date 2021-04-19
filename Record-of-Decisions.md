@@ -1,4 +1,13 @@
+## [Personal Information Disposal] [April 19, 2021]
+
+* Product Owner, Tech Leads and Design Lead decided to use a database in the Cloud for collection of personal information for the user pool, and an automated self-serve approach to disposal of personal information if a user wishes to withdraw their participation and data from the user pool. 
+1) user signs up creates row in DB ( probably the best thing to use here is a nosql db like mongo )
+2) user wants to delete their data. Goes to page and enters their email
+3) If they have an email with us a JWT token is generated including expiry in body and stored in the DB and is signed so that no tampering is possible
+4) email is sent out with link user can click with jwt in query params
+5) validate jwt and delete row if valid
 
 ## [Site Navigation] [April 14, 2021]
 
 * We got the go ahead from the Digital transformation Office (DTO) from David Pepin to drop the mega menu with themes and topics in favour of our local navigation menu. The justification for this is that we're an Alpha site and not a full service offering. We will share back with DTO any user research insights about local nav as they are reviewing their guidance on this element in the future. 
+
