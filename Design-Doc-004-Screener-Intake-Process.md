@@ -23,7 +23,7 @@ The goal of the alpha site is to provide a means for users to test and see upcom
 
 Researchers should have access to a rich pool of users that they can filter in order to find a diverse group of people for who they want to test their products according to user life experiences. For example if the goal is to test a feature to see whether it is accessible to a visually impaired user. Obviously, you only want to recruit users with visually impairments for a facilitated testing session. 
 
-To accomplish these goals we require a mechanism for users to voluntarily provide their information in order to register as a potentional tester for faciliated sessions. Researches will have access to be able to these submissions to be able to filter to their needs.
+To accomplish these goals we require a mechanism for users to voluntarily provide their information in order to register as a potentional tester for faciliated sessions. Researches will have access to be able to view these submissions to be able to filter to their needs.
 
 We plan on using [MS Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes)  as part of our O365 cloud solution to develop a form that we will embed into our Next JS application. Submissions will be collected in an excel document that is automatically linked to the form. 
 
