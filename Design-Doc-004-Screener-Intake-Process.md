@@ -17,7 +17,7 @@ Our product requires a mechanism for users to register as testers for the variou
 
 ## Context
 
->As a user I want to fill out a form with my details so that I may register to participate in a facilitated testing session of the various alpha products listed on the alpha site
+>As a user, I want to provide my details electronically so that I can become a research participant to help improve Service Canada products.
 
 The goal of the alpha site is to provide a means for users to test and see upcomming products in their early stages or alpha stage. We also want to be able to recruit users from various backgrounds and experiences to participate in facilitated sessions with researchers. This will provide prodcut owners with useful data can be used to inform decisions on which features and improvements are needed for their early stage product in order to better serve their users. 
 
