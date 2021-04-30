@@ -21,7 +21,7 @@ Our product requires a mechanism for users to register as testers for the variou
 
 The goal of the alpha site is to provide a means for users to test and see upcomming products in their early stages or alpha stage. We also want to be able to recruit users from various backgrounds and experiences to participate in facilitated sessions with researchers. This will provide prodcut owners with useful data can be used to inform decisions on which features and improvements are needed for their early stage product in order to better serve their users. 
 
-Researchers should have access to a rich pool of users that they can filter in order to find a representative sample for who they want to test their products according to user backgrounds. For example if the goal is to test a feature to see whether it is accessible to a visually impaired user. Obviously, you only want to recruit users with visually impairments for a facilitated testing session. 
+Researchers should have access to a rich pool of users that they can filter in order to find a diverse group of people for who they want to test their products according to user life experiences. For example if the goal is to test a feature to see whether it is accessible to a visually impaired user. Obviously, you only want to recruit users with visually impairments for a facilitated testing session. 
 
 To accomplish these goals we require a mechanism for users to voluntarily provide their information in order to register as a potentional tester for faciliated sessions. Researches will have access to be able to these submissions to be able to filter to their needs.
 
