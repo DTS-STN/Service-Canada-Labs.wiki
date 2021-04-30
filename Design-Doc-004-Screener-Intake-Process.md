@@ -25,7 +25,7 @@ Researchers should have access to a rich pool of users that they can filter in o
 
 To accomplish these goals we require a mechanism for users to voluntarily provide their information in order to register as a potentional tester for faciliated sessions. Researches will have access to be able to view these submissions to be able to filter to their needs.
 
-We plan on using [MS Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes)  as part of our O365 cloud solution to develop a form that we will embed into our Next JS application. Submissions will be collected in an excel document that is automatically linked to the form. 
+We plan on using [MS Forms](https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes)  as part of our O365 cloud solution to develop a form, one in English and one in French that we will embed into our Next JS application. Submissions will be collected in an excel document stored on the network in Sharepoint that is automatically linked to the form. 
 
 ## Goals and Non-Goals 
 
