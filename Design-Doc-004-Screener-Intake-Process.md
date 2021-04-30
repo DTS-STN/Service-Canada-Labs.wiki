@@ -9,7 +9,7 @@ status of design doc:
 
 Authors: Omar Nasr
 
-Reviewers: Yael Berger 2021-04-30
+Reviewers: Yael Berger 2021-04-30, Xiaopu Fung 2021-04-30
 
 ## Overview  
 
