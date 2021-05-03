@@ -1,3 +1,7 @@
+## [MS Forms for user intake] [April 30, 2021]
+
+*For MVP we will use MS Forms and O365 Sharepoint excel to manage user intake form and to collect PII from user research and testing participants. 
+
 ## [Terms and conditions] [April 21, 2021]
 
 * Product Owner did research and found that Canada.ca terms and conditions https://www.canada.ca/en/transparency/terms.html would be appropriate for use on the Alpha Site, similarly to the COVID-19 benefits finder https://covid-benefits.alpha.canada.ca/en/start. 
