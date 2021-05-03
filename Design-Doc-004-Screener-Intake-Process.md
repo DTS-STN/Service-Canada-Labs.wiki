@@ -58,7 +58,7 @@ There is no existing solution
 
 ## Proposed Solution 
 
-The propesed solution is to use MS Forms as part of our O365 subscription in order to create a multilingual form with the fields that will be provided by the product owner. This form will be embedded using an iframe in the Next JS application where it is specified in the design. The form submissions will be collected to linked spreadsheets that researches will be able to download and filter based on answers to the fields that will be created.
+The proposed solution is to use MS Forms as part of our O365 subscription in order to create a multilingual form with the fields that will be provided by the product owner. This form will be embedded using an iframe in the Next JS application where it is specified in the design. The form submissions will be collected to linked spreadsheets that researches will be able to download and filter based on answers to the fields that will be created.
 
 MS Forms supports internationalization and so one form can be used for both official languages. 
 
