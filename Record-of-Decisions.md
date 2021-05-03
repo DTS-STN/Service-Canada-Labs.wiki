@@ -1,6 +1,6 @@
 ## [MS Forms for user intake] [April 30, 2021]
 
-*For MVP we will use MS Forms and O365 Sharepoint excel to manage user intake form and to collect PII from user research and testing participants. 
+* For MVP we will use MS Forms and O365 Sharepoint excel to manage user intake form and to collect PII from user research and testing participants. 
 
 ## [Terms and conditions] [April 21, 2021]
 
