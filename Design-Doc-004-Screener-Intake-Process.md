@@ -9,7 +9,7 @@ status of design doc:
 
 Authors: Omar Nasr
 
-Reviewers: [Name of who reviewed this Design Doc and when]
+Reviewers: Yael Berger 2021-04-30, Xiaopu Fung 2021-04-30
 
 ## Overview  
 
@@ -17,13 +17,13 @@ Our product requires a mechanism for users to register as testers for the variou
 
 ## Context
 
->As a user I want to fill out a form with my details so that I may register to participate in a facilitated testing session of the various alpha products listed on the alpha site
+>As a user, I want to provide my details electronically so that I can become a research participant to help improve Service Canada products.
 
 The goal of the alpha site is to provide a means for users to test and see upcomming products in their early stages or alpha stage. We also want to be able to recruit users from various backgrounds and experiences to participate in facilitated sessions with researchers. This will provide prodcut owners with useful data can be used to inform decisions on which features and improvements are needed for their early stage product in order to better serve their users. 
 
-Researchers should have access to a rich pool of users that they can filter in order to find a representative sample for who they want to test their products according to user backgrounds. For example if the goal is to test a feature to see whether it is accessible to a visually impaired user. Obviously, you only want to recruit users with visually impairments for a facilitated testing session. 
+Researchers should have access to a rich pool of users that they can filter in order to find a diverse group of people for who they want to test their products according to user life experiences. For example if the goal is to test a feature to see whether it is accessible to a visually impaired user. Obviously, you only want to recruit users with visually impairments for a facilitated testing session. 
 
-To accomplish these goals we require a mechanism for users to voluntarily provide their information in order to register as a potentional tester for faciliated sessions. Researches will have access to be able to these submissions to be able to filter to their needs.
+To accomplish these goals we require a mechanism for users to voluntarily provide their information in order to register as a potentional tester for faciliated sessions. Researches will have access to be able to view these submissions to be able to filter to their needs.
 
 We plan on implementing this using a NoSQL MongoDB database as well as NextJS to build the nessecary form components and API routes to enable users to be able to fill up the form and sign up as a tester. We will be using GC Notify in order to send the user a confirmation email once they sign up. To view the data we plan on deploying a script that will run once a day to generate a csv and push to an Azure Storage Account who's access will be controlled by the corporate Active Directory and resource group Identity and Access Management (IAM) rules. The CSV will only contain the records of users who have confirmed their email by means of navigating to a unique link included in their confirmation email. 
 
@@ -72,7 +72,7 @@ The proposed solution can be split into three main parts.
 
 ### Researcher Data Access 
 
-The propese solution is to use MS Forms as part of our O365 subscription in order to create a multilingual form with the fields that will be provided by the product owner. This form will be embedded using an iframe in the Next JS application where it is specified in the design. The form submissions will be collected to linked spreadsheets that researches will be able to download and filter based on answers to the fields that will be created.
+The proposed solution is to use MS Forms as part of our O365 subscription in order to create a multilingual form with the fields that will be provided by the product owner. This form will be embedded using an iframe in the Next JS application where it is specified in the design. The form submissions will be collected to linked spreadsheets that researches will be able to download and filter based on answers to the fields that will be created.
 
 MS Forms supports internationalization and so one form can be used for both official languages. 
 
