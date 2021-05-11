@@ -79,13 +79,28 @@ Excellent question! While it's definetly possible to use a traditional relationa
 
 Another excellent question ! You're on a roll here ! A CUID is 25 character unique identifier that is collision resistant across distributed systems. Now if you are not a computer scientist and this is mumbo jumbo to you, it basically means unique no matter what. So in this way we are absolutely sure that each of our users have a unique identifier. 
 
-#### What if people guess CUIDs wouldn't that mean they can confirm without having access to the email specified
+#### What if people guess CUIDs wouldn't that mean they can confirm without having access to the email specified ?
 
 Wow ! You really know your stuff. The CUID is a 25 character alpha numeric text. So it's extremely difficult to guess any CUID even with a computer! CUID was designed so thats it's almost garunteed to be unique across everything so you can imagine something so unique being almost impossible to guess even with powerful computers! I say almost here because randomness ( aka uniqueness ) is a very big field in computer science and true randomness is extremely difficult to achieve.
+
+#### How do you prevent spam ?
+
+I've never been asked such great questions before !! We will be using google's reCAPTCHA v3 which is excellent and detecting bot behaviours based on movements of mouse and a myraid of other factors. If a user is suspected of being a bot a challenge is presented to confirm they are not. We will also present a thank you page once a user submits such that one would need to navigate back in order resubmit. This should prevent a majority of spam attacks we may recieve.
+
+#### What about duplicate entries ?
+
+Well that's the main benefit of having a database over a spreadsheet ! One record per email ill be generated. 
 
 
 ### Delete My Data
 
+![user delete my data architecture and flow](./images/design-doc-004/deletemydata.png)
+
+Now a user wants to delete their data as is their right. After all, it is their data! How do we do this in a secure way such that we are sure that it is the actual user that wants to delete their data. The first step is for a user to fill and submit a form with their email. If this user exists in the database ( their email matches that of a record ), then the record is retrieved and a JavaScript Web Token (JWT) token with an expiry of 10 minutes and the user's CUID is generated and included in a unique link i.g. (https://alphasite.dts-stn.com/users/delete?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyLCJjdWlkIjoiY2RzZnNkZmRzZmRzZmRGUyJ9.nZEHRqlNw8CCGBUL18XZkDWaFYeC7cxq1y_mzq93Vhg). This is sent to GC Notify along with a template ID such that GC Notify can send an email to the user in their language of choice. Once a user clicks on this link an HTTP GET request will be sent to the API. If the JWT is valid (meaning that it hasn't been altered and the token is not expired) then the CUID is extracted and if the record exists in the database with the CUID, the record is deleted.
+
+#### What the hell is a JWT and how is this secure exactly ??
+
+Awesome questions just like before ! JavaScript Web Tokens, or JWT tokens as they are more commonly known, are cryptographically secure token that store structured information called claims which are tamper proof due to the token being signed based on its contents and a secure key. If the contents are changed, the signature will not end up being the same and the token is invalidated. This means we can comfortably send around these token knowing for sure we generated them and they have not been altered. That a lot of words but basically this means no one can mess with these tokens we send, so we're sure they are valid! Within a JWT token there is information such as when the token expires and the user's CUID that we can set such that when the token expires it's no longer valid. Since this token is only included via a link sent by email, the expiry time is short enough, and the token can't be tampered with we are confident that it is the user that wants to perform this action. JWT is a known specification and widely used across distrubuted web and mobile applications. You can find a more detailed introduction [here](https://jwt.io/introduction)
 
 
 ### Researcher Data Access 
