@@ -13,19 +13,19 @@ Reviewers: Yael Berger [May 11, 2021]
 
 ## Overview  
 
-Our product requires a mechanism for users to register as testers for the various alphas listed on the site. The goal is to provide user experience researchers with a readily available pool of users that can be filtered by their answers to the various screening questions that will be asked. This design doc will outline how we plan to implement this feature in the alpha site productz
+Our product requires a mechanism for users to register as testers for the various alphas listed on the site. The goal is to provide user experience researchers with a readily available pool of users that can be filtered by their answers to the various screening questions that will be asked. This design doc will outline how we plan to implement this feature in the alpha site products
 
 ## Context
 
 >As a user, I want to provide my details electronically so that I can become a research participant to help improve Service Canada products.
 
-The goal of the alpha site is to provide a means for users to test and see upcomming products in their early stages or alpha stage. We also want to be able to recruit users from various backgrounds and experiences to participate in facilitated sessions with researchers. This will provide prodcut owners with useful data can be used to inform decisions on which features and improvements are needed for their early stage product in order to better serve their users. 
+The goal of the alpha site is to provide a means for users to test and see upcoming products in their early stages or alpha stage. We also want to be able to recruit users from various backgrounds and experiences to participate in facilitated sessions with researchers. This will provide product owners with useful data can be used to inform decisions on which features and improvements are needed for their early stage product in order to better serve their users. 
 
 Researchers should have access to a rich pool of users that they can filter in order to find a diverse group of people for who they want to test their products according to user life experiences. For example if the goal is to test a feature to see whether it is accessible to a visually impaired user. Obviously, you only want to recruit users with visually impairments for a facilitated testing session. 
 
-To accomplish these goals we require a mechanism for users to voluntarily provide their information in order to register as a potentional tester for faciliated sessions. Researches will have access to be able to view these submissions to be able to filter to their needs.
+To accomplish these goals we require a mechanism for users to voluntarily provide their information in order to register as a potential tester for facilitated sessions. Researches will have access to be able to view these submissions to be able to filter to their needs.
 
-We plan on implementing this using a NoSQL MongoDB database as well as NextJS to build the nessecary form components and API routes to enable users to be able to fill up the form and sign up as a tester. We will be using GC Notify in order to send the user a confirmation email once they sign up. To view the data we plan on deploying a script that will run once a day to generate a csv and push to an Azure Storage Account who's access will be controlled by the corporate Active Directory and resource group Identity and Access Management (IAM) rules. The CSV will only contain the records of users who have confirmed their email by means of navigating to a unique link included in their confirmation email. 
+We plan on implementing this using a NoSQL MongoDB database as well as NextJS to build the necessary form components and API routes to enable users to be able to fill up the form and sign up as a tester. We will be using GC Notify in order to send the user a confirmation email once they sign up. To view the data we plan on deploying a script that will run once a day to generate a csv and push to an Azure Storage Account who's access will be controlled by the corporate Active Directory and resource group Identity and Access Management (IAM) rules. The CSV will only contain the records of users who have confirmed their email by means of navigating to a unique link included in their confirmation email. 
 
 Users can chose to delete their data by filling out a form with their email and navigating to a unique link provided in a confirmation email sent using GC Notify.
 
@@ -34,13 +34,13 @@ Users can chose to delete their data by filling out a form with their email and 
 ### Goals 
 
 * To have an form on the alpha site that users can fill in with their information to register for testing.
-* To provide an updated spreadsheet of confirmed user submissions to researchers such that they can filter users that can be potentionally recruited for facilitated testing sessions. 
+* To provide an updated spreadsheet of confirmed user submissions to researchers such that they can filter users that can be potentially recruited for facilitated testing sessions. 
 
 ### Non-Goals 
 
 * filtering out of PII
 * Payments and compensation for users.
-* Managing which users have been contacted to participate in testing. In otherwords any sort of CRM capabilities.
+* Managing which users have been contacted to participate in testing. In other words any sort of CRM capabilities.
 
 ## Milestones 
 
@@ -61,15 +61,15 @@ There is no existing solution
 
 The proposed solution can be split into three main parts.
 
-1) User Signup: The components nessecary to allow users to be able to sign up as testers with the alpha site
-2) Delete My Data: The components nessecary to allow users to be able to delete their data at any point and time they choose
-3) Researcher Data Accesss: The components nessecary to allow researchers to be able to access the csv extract from azure storage using their Active Directory credentials. 
+1) User Signup: The components necessary to allow users to be able to sign up as testers with the alpha site
+2) Delete My Data: The components necessary to allow users to be able to delete their data at any point and time they choose
+3) Researcher Data Access: The components necessary to allow researchers to be able to access the csv extract from azure storage using their Active Directory credentials. 
 
 ### User Signup
 
-![user signup arhcitecture and flow diagram](./images/design-doc-004/usersignup.png)
+![user signup architecture and flow diagram](./images/design-doc-004/usersignup.png)
 
-User signup involves the user filling out a form on the React client application ( also within the NextJS framework ) in which the submission sends a POST request to our signup API in our NextJS REST API. A unique identifier called a Collision Resistant Unique Identifier (CUID) is generated and the record is created on the NoSQL CosmoDB ( basically an MS managed MongoDB that supports the full mongo protocol ). Once this record is created a unique link is generated where the CUID is included as a query argument i.g. (https://alphasite.dts-stn.com/confirmation?cuid=cjld2cyuq0000t3rmniod1foy).This is sent along with a template ID to GC Notify such that an email in the user's language of choice is sent to them. Once the user presses the link they will be marked as confirmed in the database and redirected to a thank you page.
+User signup involves the user filling out a form on the React client application ( also within the NextJS framework ) in which the submission sends a POST request to our signup API in our NextJS REST API. A unique identifier called a Collision Resistant Unique Identifier (CUID) is generated and the record is created on the NoSQL CosmosDB ( basically an MS managed MongoDB that supports the full mongo protocol ). Once this record is created a unique link is generated where the CUID is included as a query argument i.g. (https://alphasite.dts-stn.com/confirmation?cuid=cjld2cyuq0000t3rmniod1foy).This is sent along with a template ID to GC Notify such that an email in the user's language of choice is sent to them. Once the user presses the link they will be marked as confirmed in the database and redirected to a thank you page.
 
 #### Why the Use of a NoSQL Database ?
 
@@ -81,11 +81,11 @@ Another excellent question ! You're on a roll here ! A CUID is 25 character uniq
 
 #### What if people guess CUIDs wouldn't that mean they can confirm without having access to the email specified ?
 
-Wow ! You really know your stuff. The CUID is a 25 character alpha numeric text. So it's extremely difficult to guess any CUID even with a computer! CUID was designed so thats it's almost garunteed to be unique across everything so you can imagine something so unique being almost impossible to guess even with powerful computers! I say almost here because randomness ( aka uniqueness ) is a very big field in computer science and true randomness is extremely difficult to achieve.
+Wow ! You really know your stuff. The CUID is a 25 character alpha numeric text. So it's extremely difficult to guess any CUID even with a computer! CUID was designed so that it's almost guaranteed to be unique across everything so you can imagine something so unique being almost impossible to guess even with powerful computers! I say almost here because randomness ( aka uniqueness ) is a very big field in computer science and true randomness is extremely difficult to achieve.
 
 #### How do you prevent spam ?
 
-I've never been asked such great questions before !! We will be using google's reCAPTCHA v3 which is excellent and detecting bot behaviours based on movements of mouse and a myraid of other factors. If a user is suspected of being a bot a challenge is presented to confirm they are not. We will also present a thank you page once a user submits such that one would need to navigate back in order resubmit. This should prevent a majority of spam attacks we may recieve.
+I've never been asked such great questions before !! We will be using google's reCAPTCHA v3 which is excellent and detecting bot behaviours based on movements of mouse and a myriad of other factors. If a user is suspected of being a bot a challenge is presented to confirm they are not. We will also present a thank you page once a user submits such that one would need to navigate back in order resubmit. This should prevent a majority of spam attacks we may receive.
 
 #### What about duplicate entries ?
 
@@ -100,7 +100,7 @@ Now a user wants to delete their data as is their right. After all, it is their 
 
 #### What the hell is a JWT and how is this secure exactly ??
 
-Awesome questions just like before ! JavaScript Web Tokens, or JWT tokens as they are more commonly known, are cryptographically secure token that store structured information called claims which are tamper proof due to the token being signed based on its contents and a secure key. If the contents are changed, the signature will not end up being the same and the token is invalidated. This means we can comfortably send around these token knowing for sure we generated them and they have not been altered. That a lot of words but basically this means no one can mess with these tokens we send, so we're sure they are valid! Within a JWT token there is information such as when the token expires and the user's CUID that we can set such that when the token expires it's no longer valid. Since this token is only included via a link sent by email, the expiry time is short enough, and the token can't be tampered with we are confident that it is the user that wants to perform this action. JWT is a known specification and widely used across distrubuted web and mobile applications. You can find a more detailed introduction [here](https://jwt.io/introduction)
+Awesome questions just like before ! JavaScript Web Tokens, or JWT tokens as they are more commonly known, are cryptographically secure token that store structured information called claims which are tamper proof due to the token being signed based on its contents and a secure key. If the contents are changed, the signature will not end up being the same and the token is invalidated. This means we can comfortably send around these token knowing for sure we generated them and they have not been altered. That a lot of words but basically this means no one can mess with these tokens we send, so we're sure they are valid! Within a JWT token there is information such as when the token expires and the user's CUID that we can set such that when the token expires it's no longer valid. Since this token is only included via a link sent by email, the expiry time is short enough, and the token can't be tampered with we are confident that it is the user that wants to perform this action. JWT is a known specification and widely used across distributed web and mobile applications. You can find a more detailed introduction [here](https://jwt.io/introduction)
 
 
 ### Researcher Data Access
@@ -123,11 +123,11 @@ You can think of it as basically a cloud filesystem sort of like GC Docs whereby
 
 ## Testability, Monitoring and Alerting 
 
-Azure alerting and logging has all been set up in the cloud. This solution leverages that infastructure so that any errors or performance issues can be addressed. 
+Azure alerting and logging has all been set up in the cloud. This solution leverages that infrastructure so that any errors or performance issues can be addressed. 
 
 ## Additional Impacts
 
-* PII may be accidently provided since there is no mechanism that can be implemented to filter this out?
+* PII may be accidentally provided since there is no mechanism that can be implemented to filter this out?
 
 
 ## Open Questions 
