@@ -67,8 +67,26 @@ The proposed solution can be split into three main parts.
 
 ### User Signup
 
+![user signup arhcitecture and flow diagram](./images/design-doc-004/usersignup.png)
+
+User signup involves the user filling out a form on the React client application ( also within the NextJS framework ) in which the submission sends a POST request to our signup API in our NextJS REST API. A unique identifier called a Collision Resistant Unique Identifier (CUID) is generated and the record is created on the NoSQL CosmoDB ( basically an MS managed MongoDB that supports the full mongo protocol ). Once this record is created a unique link is generated where the CUID is included as a query argument i.g. (https://alphasite.dts-stn.com/confirmation?cuid=cjld2cyuq0000t3rmniod1foy).This is sent along with a template ID to GC Notify such that an email in the user's language of choice is sent to them. Once the user presses the link they will be marked as confirmed in the database and redirected to a thank you page.
+
+#### Why the Use of a NoSQL Database ?
+
+Excellent question! While it's definetly possible to use a traditional relational DB here ( postgreSQL or whatever flavour you like ), a NoSQL database does not require a schema. Thus, we can modify, add or delete fields on any user record without having to perform any database migrations! Saves a bunch of headaches. Our data is not relational in anyway, (i.e. Not more than one normalized table ) and thus the benefits of a relational database are outshined by the fact that no migrations need be performed.
+
+#### What the hell is a CUID and why are you using it ?
+
+Another excellent question ! You're on a roll here ! A CUID is 25 character unique identifier that is collision resistant across distributed systems. Now if you are not a computer scientist and this is mumbo jumbo to you, it basically means unique no matter what. So in this way we are absolutely sure that each of our users have a unique identifier. 
+
+#### What if people guess CUIDs wouldn't that mean they can confirm without having access to the email specified
+
+Wow ! You really know your stuff. The CUID is a 25 character alpha numeric text. So it's extremely difficult to guess any CUID even with a computer! CUID was designed so thats it's almost garunteed to be unique across everything so you can imagine something so unique being almost impossible to guess even with powerful computers! I say almost here because randomness ( aka uniqueness ) is a very big field in computer science and true randomness is extremely difficult to achieve.
+
 
 ### Delete My Data
+
+
 
 ### Researcher Data Access 
 
