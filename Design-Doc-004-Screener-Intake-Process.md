@@ -33,7 +33,7 @@ Users can chose to delete their data by filling out a form with their email and 
 
 ### Goals 
 
-* To have an form on the alpha site that users can fill in with their information to register for testing.
+* To have an form on the user engagement site that users can fill in with their information to register for testing.
 * To provide an updated spreadsheet of confirmed user submissions to researchers such that they can filter users that can be potentially recruited for facilitated testing sessions. 
 
 ### Non-Goals 
