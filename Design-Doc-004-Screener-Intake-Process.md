@@ -9,7 +9,7 @@ status of design doc:
 
 Authors: Omar Nasr
 
-Reviewers: Yael Berger 2021-04-30, Xiaopu Fung 2021-04-30
+Reviewers: [ Reviewers and Dates ]
 
 ## Overview  
 
@@ -103,27 +103,37 @@ Now a user wants to delete their data as is their right. After all, it is their 
 Awesome questions just like before ! JavaScript Web Tokens, or JWT tokens as they are more commonly known, are cryptographically secure token that store structured information called claims which are tamper proof due to the token being signed based on its contents and a secure key. If the contents are changed, the signature will not end up being the same and the token is invalidated. This means we can comfortably send around these token knowing for sure we generated them and they have not been altered. That a lot of words but basically this means no one can mess with these tokens we send, so we're sure they are valid! Within a JWT token there is information such as when the token expires and the user's CUID that we can set such that when the token expires it's no longer valid. Since this token is only included via a link sent by email, the expiry time is short enough, and the token can't be tampered with we are confident that it is the user that wants to perform this action. JWT is a known specification and widely used across distrubuted web and mobile applications. You can find a more detailed introduction [here](https://jwt.io/introduction)
 
 
-### Researcher Data Access 
+### Researcher Data Access
 
-The proposed solution is to use MS Forms as part of our O365 subscription in order to create a multilingual form with the fields that will be provided by the product owner. This form will be embedded using an iframe in the Next JS application where it is specified in the design. The form submissions will be collected to linked spreadsheets that researches will be able to download and filter based on answers to the fields that will be created.
+![architecture and flow diagram of how a researcher can access user data](./images/design-doc-004/userresearch.png)
 
-MS Forms supports internationalization and so one form can be used for both official languages. 
+So now comes the question of how a researcher is supposed to access user records. We need a secure way to do it such that only those that have authority to access the data are able to do so. To solve this we will use our Azure clouds integration with Active Directory as well as IAM rules on our resource group to only allow researchers read only access to a csv extract generated once 24 hours via a serverless azure function.
+
+#### Why serverless and what is that anyways, why are you using it here?
+
+I've now come to expect excellent questions from you always! Serverless just means that we don't have to deal with any of the underlying compute ( servers in cloud terms ), deploying and running code on them, or scaling out. There is still definitely servers it's just we don't have to deal with them. You can also schedule scripts to run on a timed schedule by a few clicks ! This makes a serverless function an excellent use case for exactly what we need to do, generate a CSV extract of the database to push to the Azure Storage Account every 24h.
+
+### Python ? Why are you using that ??
+
+Python is well geared to deal with data as it has some excellent libraries such as [Pandas](https://pandas.pydata.org/) to easily pull out data and generate a CSV. In the future we may be looking at augmenting data perhaps with some machine learning classification and so python provides a solid foundation to build on.
+
+### Azure Storage Container ? What's That ?
+
+You can think of it as basically a cloud filesystem sort of like GC Docs whereby you can securely upload files for users that have access download them. The generated CSV will be pushed here and the researchers will have read only access. Note the previous, last days extract, CSV will be deleted once the new one is generated.
 
 ## Testability, Monitoring and Alerting 
 
-MS Forms is a SaaS product that is provided through ESDC's O365 cloud subscription.
+Azure alerting and logging has all been set up in the cloud. This solution leverages that infastructure so that any errors or performance issues can be addressed. 
 
 ## Additional Impacts
- 
-* Will require manual effort to filter and clean data from submissions
-* PII may be accidently provided since there is no mechanism that can be implemented to filter this out as MS Forms is a SaaS product. 
-* No spam prevention mechanism. This makes our site vulnerable to spam bots.
+
+* PII may be accidently provided since there is no mechanism that can be implemented to filter this out?
 
 
 ## Open Questions 
 
-1) How will PII be handled ?
-2) How will spam be prevented ? Are their features that are built in to MS Forms to prevent this? Currently this looks like [this is not possible](https://techcommunity.microsoft.com/t5/microsoft-forms/is-there-a-way-to-prevent-spam-responses-using-bots-in-forms-e-g/m-p/2000879)
+1) How will PII be handled ? Is a disclaimer enough ? What if we find PII in our data, do we have protocols to dispense ? 
+
 
 
  
