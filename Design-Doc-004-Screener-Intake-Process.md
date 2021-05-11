@@ -61,7 +61,7 @@ There is no existing solution
 
 The proposed solution can be split into three main parts.
 
-1) User Signup: The components necessary to allow users to be able to sign up as testers with the alpha site
+1) User Signup: The components necessary to allow users to be able to sign up as testers with the user engagement site
 2) Delete My Data: The components necessary to allow users to be able to delete their data at any point and time they choose
 3) Researcher Data Access: The components necessary to allow researchers to be able to access the csv extract from azure storage using their Active Directory credentials. 
 
