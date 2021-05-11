@@ -13,7 +13,7 @@ Reviewers: Yael Berger [May 11, 2021]
 
 ## Overview  
 
-Our product requires a mechanism for users to register as participants in user research activities and usability testing for the various alphas listed on the site. The goal is to provide user experience researchers with a readily available pool of users that can be filtered by their answers to the various screening questions that will be asked. This design doc will outline how we plan to implement this feature in the user enagegement site product.
+Our product requires a mechanism for users to register as participants in user research activities and usability testing for the various alphas listed on the site. The goal is to provide user experience researchers with a readily available pool of users that can be filtered by their answers to the various screening questions that will be asked. This design doc will outline how we plan to implement this feature in the user engagement site product.
 
 ## Context
 
@@ -69,11 +69,11 @@ The proposed solution can be split into three main parts.
 
 ![user signup architecture and flow diagram](./images/design-doc-004/usersignup.png)
 
-User signup involves the user filling out a form on the React client application ( also within the NextJS framework ) in which the submission sends a POST request to our signup API in our NextJS REST API. A unique identifier called a Collision Resistant Unique Identifier (CUID) is generated and the record is created on the NoSQL CosmosDB ( basically an MS managed MongoDB that supports the full mongo protocol ). Once this record is created a unique link is generated where the CUID is included as a query argument i.g. (https://alphasite.dts-stn.com/confirmation?cuid=cjld2cyuq0000t3rmniod1foy).This is sent along with a template ID to GC Notify such that an email, in the user's language of choice, is sent to them. Once the user presses the link, they will be marked as confirmed in the database and redirected to a thank you page.
+User signup involves the user filling out a form on the React client application ( also within the NextJS framework ) in which the submission sends a POST request to our signup API in our NextJS REST API. A unique identifier called a Collision Resistant Unique Identifier (CUID) is generated and the record is created on the NoSQL CosmosDB ( basically an MS managed MongoDB that supports the full mongo protocol ). Once this record is created a unique link is generated where the CUID is included as a query argument i.g. (https://alphasite.dts-stn.com/confirmation?cuid=cjld2cyuq0000t3rmniod1foy). This is sent along with a template ID to GC Notify such that an email, in the user's language of choice, is sent to them. Once the user presses the link, they will be marked as confirmed in the database and redirected to a thank you page.
 
 #### Why the Use of a NoSQL Database ?
 
-Excellent question! While it's definetly possible to use a traditional relational DB here ( postgreSQL or whatever flavour you like ), a NoSQL database does not require a schema. Thus, we can modify, add or delete fields on any user record without having to perform any database migrations! Saves a bunch of headaches. Our data is not relational in anyway, (i.e. Not more than one normalized table ) and thus the benefits of a relational database are out shined by the fact that no migrations need be performed.
+Excellent question! While it's definitely possible to use a traditional relational DB here ( postgreSQL or whatever flavour you like ), a NoSQL database does not require a schema. Thus, we can modify, add or delete fields on any user record without having to perform any database migrations! Saves a bunch of headaches. Our data is not relational in anyway, (i.e. Not more than one normalized table ) and thus the benefits of a relational database are out shined by the fact that no migrations need be performed.
 
 #### What the hell is a CUID and why are you using it ?
 
@@ -85,11 +85,11 @@ Wow ! You really know your stuff. The CUID is a 25 character alpha numeric text.
 
 #### How do you prevent spam ?
 
-I've never been asked such great questions before !! We will be using google's reCAPTCHA v3 which is excellent and detecting bot behaviours based on movements of mouse and a myriad of other factors. If a user is suspected of being a bot a challenge is presented to confirm they are not. We will also present a thank you page once a user submits such that one would need to navigate back in order resubmit. This should prevent a majority of spam attacks we may receive.
+I've never been asked such great questions before !! We will be using Google's reCAPTCHA v3 which is excellent and detecting bot behaviours based on movements of mouse and a myriad of other factors. If a user is suspected of being a bot a challenge is presented to confirm they are not. We will also present a thank you page once a user submits such that one would need to navigate back in order to resubmit. This should prevent a majority of spam attacks we may receive.
 
 #### What about duplicate entries ?
 
-Well that's the main benefit of having a database over a spreadsheet ! One record per email ill be generated. 
+Well that's the main benefit of having a database over a spreadsheet ! One record per email will be generated. 
 
 
 ### Delete My Data
@@ -98,7 +98,7 @@ Well that's the main benefit of having a database over a spreadsheet ! One recor
 
 Now a user wants to delete their data as is their right. After all, it is their data! How do we do this in a secure way such that we are sure that it is the actual user that wants to delete their data. The first step is for a user to fill and submit a form with their email. If this user exists in the database ( their email matches that of a record ), then the record is retrieved and a JavaScript Web Token (JWT) token with an expiry of 10 minutes and the user's CUID is generated and included in a unique link i.g. (https://alphasite.dts-stn.com/users/delete?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyLCJjdWlkIjoiY2RzZnNkZmRzZmRzZmRGUyJ9.nZEHRqlNw8CCGBUL18XZkDWaFYeC7cxq1y_mzq93Vhg). This is sent to GC Notify along with a template ID such that GC Notify can send an email to the user in their language of choice. Once a user clicks on this link an HTTP GET request will be sent to the API. If the JWT is valid (meaning that it hasn't been altered and the token is not expired) then the CUID is extracted and if the record exists in the database with the CUID, the record is deleted.
 
-#### What the hell is a JWT and how is this secure exactly ??
+#### What the heck is a JWT and how is this secure exactly ??
 
 Awesome questions just like before ! JavaScript Web Tokens, or JWT tokens as they are more commonly known, are cryptographically secure token that store structured information called claims. Claims are tamper proof due to the token being signed based on its contents and a secure key. If the contents are changed, the signature will not end up being the same and the token is invalidated. This means we can comfortably send around these tokens knowing for sure we generated them and they have not been altered. That's a lot of words, but basically this means no one can mess with these tokens we send. We're sure they are valid! Within a JWT token there is information such as when the token expires and the user's CUID that we can set such that when the token expires it's no longer valid. Since this token is only included via a link sent by email, the expiry time is short enough, and the token can't be tampered with, we are confident that it is the user that wants to perform this action. JWT is a known specification and widely used across distributed web and mobile applications. You can find a more detailed introduction [here](https://jwt.io/introduction)
 
