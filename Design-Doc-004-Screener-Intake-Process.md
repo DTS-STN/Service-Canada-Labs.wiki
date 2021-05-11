@@ -13,17 +13,17 @@ Reviewers: Yael Berger [May 11, 2021]
 
 ## Overview  
 
-Our product requires a mechanism for users to register as testers for the various alphas listed on the site. The goal is to provide user experience researchers with a readily available pool of users that can be filtered by their answers to the various screening questions that will be asked. This design doc will outline how we plan to implement this feature in the alpha site products
+Our product requires a mechanism for users to register as participants in user research activities and usability testing for the various alphas listed on the site. The goal is to provide user experience researchers with a readily available pool of users that can be filtered by their answers to the various screening questions that will be asked. This design doc will outline how we plan to implement this feature in the user enagegement site product.
 
 ## Context
 
 >As a user, I want to provide my details electronically so that I can become a research participant to help improve Service Canada products.
 
-The goal of the alpha site is to provide a means for users to test and see upcoming products in their early stages or alpha stage. We also want to be able to recruit users from various backgrounds and experiences to participate in facilitated sessions with researchers. This will provide product owners with useful data can be used to inform decisions on which features and improvements are needed for their early stage product in order to better serve their users. 
+The goal of the user engagement site is to provide a means for users to test and see upcoming products in their early stages or alpha stage. We also want to be able to recruit users from various backgrounds and experiences to participate in facilitated sessions with researchers. This will provide product owners with useful data can be used to inform decisions on which features and improvements are needed for their early stage product in order to better serve their users. 
 
-Researchers should have access to a rich pool of users that they can filter in order to find a diverse group of people for who they want to test their products according to user life experiences. For example if the goal is to test a feature to see whether it is accessible to a visually impaired user. Obviously, you only want to recruit users with visually impairments for a facilitated testing session. 
+Researchers should have access to a rich pool of users that they can filter in order to find a diverse group of people to test their products with according to user life experiences. For example if the goal is to test a feature to see whether it is accessible to a visually impaired user, then you only want to recruit users with visually impairments for a facilitated testing session. 
 
-To accomplish these goals we require a mechanism for users to voluntarily provide their information in order to register as a potential tester for facilitated sessions. Researches will have access to be able to view these submissions to be able to filter to their needs.
+To accomplish these goals we require a mechanism for users to voluntarily provide their information in order to register as a potential participant for facilitated sessions. Researches will have access to be able to view these submissions to be able to filter to their needs.
 
 We plan on implementing this using a NoSQL MongoDB database as well as NextJS to build the necessary form components and API routes to enable users to be able to fill up the form and sign up as a tester. We will be using GC Notify in order to send the user a confirmation email once they sign up. To view the data we plan on deploying a script that will run once a day to generate a csv and push to an Azure Storage Account who's access will be controlled by the corporate Active Directory and resource group Identity and Access Management (IAM) rules. The CSV will only contain the records of users who have confirmed their email by means of navigating to a unique link included in their confirmation email. 
 
