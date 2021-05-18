@@ -2,6 +2,7 @@
 
 * For MVP we will use MS Forms and O365 Sharepoint excel to manage user intake form and to collect PII from user research and testing participants.
 * Waiting on confirmation from IT Security if MS Forms is approved for protected information [May 6, 2021]
+* The PO and Tech Lead decided against MS Forms because it doesn't have a mechanism for spam prevention [May 18, 2021]
 
 ## [Terms and conditions] [April 21, 2021]
 
