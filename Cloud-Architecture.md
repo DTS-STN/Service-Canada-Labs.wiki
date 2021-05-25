@@ -1,5 +1,5 @@
 # Azure Cloud Architecture Diagram for Alpha Site
 
-author: Adam Andrews
+Authors: Adam Andrews, Eric Dube, Omar Nasr
 
 ![diagram showing azure cloud architecture](./images/cloud-architecture/cloud-arch.png)
