@@ -30,21 +30,6 @@ One of the requirements for federal government websites is that they are availab
 
 * This solution does not address the implementation of i18n for additional pages on the website which will likely require dynamic routing and dynamic page generation using `getStaticPaths` to ensure multiple locale-specific URLs for each page.
 
-
-## Milestones 
-
-`Start Date: [ some date ]`
-
-```
-Milestone 1 - [ goal ] [date]
-Milestone 2 - [ goal ] [date]
-.
-.
-.
-```
-
-`End Date: [ some date ]`
-
 ## Existing Solution 
 
 There is no existing solution.
