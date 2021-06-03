@@ -1,8 +1,13 @@
+## [Custom user intake form] [May 7, 2021] 
+
+* The Alpha Site was assessed as Unclassified and so the PO and Tech Leads determined that a custom intake form and cloud database would be the best solution https://github.com/DTS-STN/Alpha-Site/wiki/Design-Doc-004-Screener-Intake-Process
+
 ## [MS Forms for user intake] [April 30, 2021]
 
 * For MVP we will use MS Forms and O365 Sharepoint excel to manage user intake form and to collect PII from user research and testing participants.
 * Waiting on confirmation from IT Security if MS Forms is approved for protected information [May 6, 2021]
-* The PO and Tech Lead decided against MS Forms because it doesn't have a mechanism for spam prevention [May 18, 2021]
+* The PO and Tech Lead decided **against** MS Forms because it doesn't have a mechanism for spam prevention [May 18, 2021]
+* The team decided **against** using MS Forms because it is not approved for protected information
 
 ## [Terms and conditions] [April 21, 2021]
 
