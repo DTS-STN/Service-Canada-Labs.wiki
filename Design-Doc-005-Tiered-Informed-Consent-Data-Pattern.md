@@ -6,6 +6,8 @@ status of design doc:
 ![finalized status](https://img.shields.io/badge/Status-Finalized-green)
 ![archived](https://img.shields.io/badge/Status-Archived-lightgrey)
 
+![draft status](https://img.shields.io/badge/Status-Draft-red)
+
 Authors: Yael Berger]
 
 Reviewers: [Name of who reviewed this Design Doc and when]
