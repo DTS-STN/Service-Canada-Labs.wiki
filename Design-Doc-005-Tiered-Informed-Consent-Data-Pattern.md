@@ -1,4 +1,4 @@
-# [ Title of Design Doc ]
+# [ 005 Tiered Informed Consent Data Pattern ]
 
 status of design doc:
 ![draft status](https://img.shields.io/badge/Status-Draft-red)
@@ -6,7 +6,7 @@ status of design doc:
 ![finalized status](https://img.shields.io/badge/Status-Finalized-green)
 ![archived](https://img.shields.io/badge/Status-Archived-lightgrey)
 
-Authors: [Names of who Authored this Design Doc]
+Authors: Yael Berger]
 
 Reviewers: [Name of who reviewed this Design Doc and when]
 
