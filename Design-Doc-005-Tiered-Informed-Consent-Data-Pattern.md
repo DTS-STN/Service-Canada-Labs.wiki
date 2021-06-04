@@ -15,6 +15,66 @@ Reviewers: [Name of who reviewed this Design Doc and when]
 ## Overview  
 
 High level summary describing what this design doc entails. Should inform the reader whether its useful for them or not... 3 paragraphs max
+DECD’s User Testing (Alpha) Site is intended to help facilitate experimentation and continuous improvement for digital services in the Alpha phase of development. 
+
+Web analytics on the Alpha Site will serve an important function in collecting data on Alpha services to assist in this process and ensure that any necessary changes can be made before service delivery. This data collection will also help build and maintain our Service Analytics Evidence Base. 
+
+As with any form of data collection or use, potential impacts on data subjects/users including how the service will fulfill their privacy, security, and digital/data rights must be considered.  
+
+For instance, services like the Alpha Site must obtain meaningful consent from the user for data collection and use in web analytics.  
+
+Since services across the Digital Channel would also likely use web analytics, it could be useful to develop a data pattern for consent in this context. 
+
+ 
+
+Potential Data Pattern: Consent – Opt-in/-out 
+
+ 
+
+One way of implementing consent is to offer users the option to opt-in or out of different kinds of data collection, management, and use.  
+
+The granularity of these options can vary from opting in/out of all analytics, to opting in/out of specific types of analytics (e.g. behavioural analytics). The former offers a more binary privacy choice, whereas the later offers choices along a spectrum. 
+
+Below is a list of the potential components which could be included in a data pattern for opting in or out of web analytics. 
+
+Purpose 
+
+Description of what the pattern intends to do (e.g. Allows the user to decide what types of analytics information they are willing to disclose and for what purposes/uses.) 
+
+Impact Analysis 
+
+Description of Advantages and Disadvantages 
+
+Links to Privacy/Threat Risk Assessments 
+
+Links to User Research conducted to form this pattern 
+
+Implementation 
+
+Criteria to decide where this pattern should be used and or where it shouldn’t be used 
+
+Guidance on how to best implement the pattern 
+
+Metrics to help identify when this pattern is working and when it isn’t 
+
+Use Cases 
+
+Links to services where this pattern is used 
+
+Related Patterns 
+
+Links to services where a related pattern is used 
+
+Technical Components 
+
+Sample code (e.g. HTML and CSS) 
+
+Sample UI/UX (e.g. Pop-up with toggles) 
+
+Sample content (e.g. Notice of Collection) 
+
+Data Icons (e.g. types of data, types of data use, etc.) 
+
 
 
 ## Context
