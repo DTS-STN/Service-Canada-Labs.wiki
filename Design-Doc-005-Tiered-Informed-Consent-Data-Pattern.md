@@ -15,6 +15,7 @@ Reviewers: [Name of who reviewed this Design Doc and when]
 ## Overview  
 
 High level summary describing what this design doc entails. Should inform the reader whether its useful for them or not... 3 paragraphs max
+
 DECD’s User Testing (Alpha) Site is intended to help facilitate experimentation and continuous improvement for digital services in the Alpha phase of development. 
 
 Web analytics on the Alpha Site will serve an important function in collecting data on Alpha services to assist in this process and ensure that any necessary changes can be made before service delivery. This data collection will also help build and maintain our Service Analytics Evidence Base. 
@@ -27,7 +28,7 @@ Since services across the Digital Channel would also likely use web analytics, i
 
  
 
-Potential Data Pattern: Consent – Opt-in/-out 
+# Potential Data Pattern: Consent – Opt-in/-out 
 
  
 
