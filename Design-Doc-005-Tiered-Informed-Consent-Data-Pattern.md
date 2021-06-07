@@ -14,7 +14,7 @@ Reviewers: [Name of who reviewed this Design Doc and when]
 
 ## Overview  
 
-DECD’s User Testing (Alpha) Site is intended to help facilitate experimentation and continuous improvement for digital services in the Alpha phase of development. 
+The Alpha Site is intended to help facilitate experimentation and continuous improvement for digital services in the Alpha phase of development. 
 
 Web analytics on the Alpha Site will serve an important function in collecting data on Alpha services to assist in this process and ensure that any necessary changes can be made before service delivery. This data collection will also help build and maintain our Service Analytics Evidence Base. 
 
