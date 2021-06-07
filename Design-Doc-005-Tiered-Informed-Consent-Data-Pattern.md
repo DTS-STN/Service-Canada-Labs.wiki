@@ -14,15 +14,11 @@ Reviewers: [Name of who reviewed this Design Doc and when]
 
 ## Overview  
 
-High level summary describing what this design doc entails. Should inform the reader whether its useful for them or not... 3 paragraphs max
-
 DECD’s User Testing (Alpha) Site is intended to help facilitate experimentation and continuous improvement for digital services in the Alpha phase of development. 
 
 Web analytics on the Alpha Site will serve an important function in collecting data on Alpha services to assist in this process and ensure that any necessary changes can be made before service delivery. This data collection will also help build and maintain our Service Analytics Evidence Base. 
 
-As with any form of data collection or use, potential impacts on data subjects/users including how the service will fulfill their privacy, security, and digital/data rights must be considered.  
-
-For instance, services like the Alpha Site must obtain meaningful consent from the user for data collection and use in web analytics.  
+As with any form of data collection or use, potential impacts on data subjects/users including how the service will fulfill their privacy, security, and digital/data rights must be considered. For instance, services like the Alpha Site must obtain meaningful consent from the user for data collection and use in web analytics.  
 
 Since services across the Digital Channel would also likely use web analytics, it could be useful to develop a data pattern for consent in this context. 
 
