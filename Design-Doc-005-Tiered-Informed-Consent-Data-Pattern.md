@@ -77,7 +77,7 @@ Data Icons (e.g. types of data, types of data use, etc.)
 ## Context
 
 Here is the user story we are trying to implement: 
-`As a user I want to know what data the government is collecting about me, and how it will be used so that I can control what information I give them, and when. As a user I care about my privacy and my rights to not have my data collected, used or sold without my permission so that I can trust the government when I use their digital services.`
+> As a user I want to know what data the government is collecting about me, and how it will be used so that I can control what information I give them, and when. As a user I care about my privacy and my rights to not have my data collected, used or sold without my permission so that I can trust the government when I use their digital services.
 
 ## Goals and Non-Goals 
 
