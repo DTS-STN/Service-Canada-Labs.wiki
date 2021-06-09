@@ -2,7 +2,7 @@
 
 status of design doc:
 
-![finalized status](https://img.shields.io/badge/Status-Finalized-green)
+![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow)
 
 Authors: Jordan Willis, Omar Nasr
 
