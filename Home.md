@@ -21,7 +21,7 @@ The Alpha Site is a product being built by the Digital Excellence and Client Dat
 |  001          | Landing Page and Content Management System | ![finalized status](https://img.shields.io/badge/Status-Finalized-green)     |
 |  002          | Report a Problem                           | ![finalized status](https://img.shields.io/badge/Status-Finalized-green)     |
 |  003          | Internationalization Static Pages          | ![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow)|        
-|  004          | Screener Intake Process                    | ![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow)|     
+|  004          | Screener Intake Process                    | ![finalized status](https://img.shields.io/badge/Status-Finalized-green)     |     
 ## Repositories
 
 | Repository Name           | Repository Link  🔗                       | Repository Description                    |
