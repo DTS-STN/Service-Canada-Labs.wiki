@@ -32,7 +32,7 @@ The C19 Benefits Finder is an example of an application that has dealt with this
 
 ## Proposed Solution 
 
-I propose the existing solution. Regex is fairly straightforward to implement and we can develop a system for taking care of the cases in which PII needs to be manually taken care of.
+We propose the existing solution. Regex is fairly straightforward to implement and we can develop a system for taking care of the cases in which PII needs to be manually taken care of.
 
 ## Testability, Monitoring and Alerting 
 
