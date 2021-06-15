@@ -19,7 +19,7 @@ As we have an unclassified designation, we must do the utmost to ensure we are n
 ### Goals 
 
 * Prevent users from entering PII into fields. PII includes name, address, SIN and financial information.
-* If users do manage to enter PII into a form or field that is sent to us, we have a system in place to log that PII information was received, removed, and by whom.
+* If users do manage to enter PII into a form or field that is sent to us, we have a system in place to log that PII information was received, removed, by whom and how.
 * We are successful when the majority of PII is prevented programmatically (regex etc.) and any PII that is not prevented in this way is handled quickly and the incident logged in some detail.
 
 ### Non-Goals 
