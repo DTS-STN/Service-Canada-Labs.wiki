@@ -14,11 +14,6 @@ Reviewers: [Name of who reviewed this Design Doc and when]
 
 As we have an unclassified designation, we must do the utmost to ensure we are not receiving or storing personally identifiable information (PII) through our feedback forms or other contact methods.
 
-
-## Context
-
-A description of the problem trying to be solved. This is a good place to include the related user story and explain why this solution is necessary
-
 ## Goals and Non-Goals 
 
 ### Goals 
