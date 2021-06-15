@@ -1,4 +1,4 @@
-# [ Title of Design Doc ]
+# Preventing Personally Identifiable Information
 
 status of design doc:
 ![draft status](https://img.shields.io/badge/Status-Draft-red)
