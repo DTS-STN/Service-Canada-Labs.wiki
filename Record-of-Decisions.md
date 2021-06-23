@@ -1,6 +1,6 @@
 ## [Search bar] [June 23, 2021] 
 
-*The team determined that until we have more content on the Alpha Site we will not implement a search bar for first release and will rely on site navigation and breadcrumbs to guide users to the appropriate pages.
+* The team determined that until we have more content on the Alpha Site we will not implement a search bar for first release and will rely on site navigation and breadcrumbs to guide users to the appropriate pages.
 
 ## [Feedback Widget] [June 23, 2021] 
 
