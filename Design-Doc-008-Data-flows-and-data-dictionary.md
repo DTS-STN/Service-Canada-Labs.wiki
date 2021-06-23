@@ -71,6 +71,6 @@ examples:
 
 Any open questions that can't be currently addressed
 
-(link) [www.canada.ca]
+[link] (www.canada.ca)
 
  
