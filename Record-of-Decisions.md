@@ -1,3 +1,7 @@
+## [Feedback Widget] [June 23, 2021] 
+
+* The team determined that Report a Problem widget and Did you find what you were looking for widget do not meet the needs for prototypes being tested on the Alpha Site and so the team is building a custom feedback widget for prototypes that for first release will ask one question "How can we do better?" 
+
 ## [Custom user intake form] [May 7, 2021] 
 
 * The Alpha Site was assessed as Unclassified and so the PO and Tech Leads determined that a custom intake form and cloud database would be the best solution https://github.com/DTS-STN/Alpha-Site/wiki/Design-Doc-004-Screener-Intake-Process
