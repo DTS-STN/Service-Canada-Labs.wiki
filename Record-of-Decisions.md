@@ -1,3 +1,7 @@
+## [Search bar] [June 23, 2021] 
+
+*The team determined that until we have more content on the Alpha Site we will not implement a search bar for first release and will rely on site navigation and breadcrumbs to guide users to the appropriate pages.
+
 ## [Feedback Widget] [June 23, 2021] 
 
 * The team determined that Report a Problem widget and Did you find what you were looking for widget do not meet the needs for prototypes being tested on the Alpha Site and so the team is building a custom feedback widget for prototypes that for first release will ask one question "How can we do better?" 
