@@ -34,11 +34,11 @@ The granularity of these options can vary from opting in/out of all analytics, t
 
 Below is a list of the potential components which could be included in a data pattern for opting in or out of web analytics. 
 
-Purpose 
+## Purpose 
 
 Description of what the pattern intends to do (e.g. Allows the user to decide what types of analytics information they are willing to disclose and for what purposes/uses.) 
 
-Impact Analysis 
+## Impact Analysis 
 
 Description of Advantages and Disadvantages 
 
@@ -46,7 +46,7 @@ Links to Privacy/Threat Risk Assessments
 
 Links to User Research conducted to form this pattern 
 
-Implementation 
+## Implementation 
 
 Criteria to decide where this pattern should be used and or where it shouldn’t be used 
 
@@ -54,15 +54,15 @@ Guidance on how to best implement the pattern
 
 Metrics to help identify when this pattern is working and when it isn’t 
 
-Use Cases 
+## Use Cases 
 
 Links to services where this pattern is used 
 
-Related Patterns 
+## Related Patterns 
 
 Links to services where a related pattern is used 
 
-Technical Components 
+## Technical Components 
 
 Sample code (e.g. HTML and CSS) 
 
