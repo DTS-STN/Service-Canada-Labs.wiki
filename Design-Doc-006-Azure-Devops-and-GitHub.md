@@ -1,7 +1,5 @@
 # 006 GitHub and Azure DevOps
 
-status of design doc:
-
 ![draft status](https://img.shields.io/badge/Status-Draft-red)
 
 <!-- ![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow)-->

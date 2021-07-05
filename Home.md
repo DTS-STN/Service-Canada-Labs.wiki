@@ -2,29 +2,34 @@
 
 We are using this space to work in the open and to document work and record of decisions by the development team. While this repository specifically hosts the code for the front end, it will not be the only repository hosting code for this product. Please see table below for list of active repositories for this product. If you have any questions, please email jordan.willis@hrsdc-rhdcc.gc.ca or paul.craig@hrsdc-rhdcc.gc.ca .
 
-## What is the Alpha Site ? 
+## What is the Alpha Site ?
 
 The Alpha Site is a product being built by the Digital Experience and Client Data (DECD) unit within Employment and Social Development Canada (ESDC) which is a department of the Government of Canada. This product is part of a larger project occurring within ESDC to modernize benefits delivery to Canadian citizens and residents aptly called Benefits Delivery Modernization (BDM) . The goal of this product is to be a digital platform where the general public is able to be see, test and provide feedback on `Alphas` which are early stage products under development by DECD and partners. This will allow early and rapid collection of user feedback which is vital in delivering useful products with excellent user experience.
 
 ## What Can I Expect to Find in This Wiki
 
-`Design Documents`: These are technical documents which outline in detail how a feature on the Alpha Site product is accomplished. We use these to ensure consistency across our team when working together on a particular feature 
+`Design Documents`: These are technical documents which outline in detail how a feature on the Alpha Site product is accomplished. We use these to ensure consistency across our team when working together on a particular feature
 
 `Record of Decisions`: Decisions we have come up with as a team whether technical or in a particular way of working
 
-`Technical Documentation`: Technical documentation on aspects of an application or particular tools we are using 
+`Technical Documentation`: Technical documentation on aspects of an application or particular tools we are using
 
-## Design Documents 
+## Design Documents
 
-| Design Doc #  | Design Doc Name                            | Design Doc Status                                                            |   
-|---------------|--------------------------------------------|------------------------------------------------------------------------------|
-|  001          | Landing Page and Content Management System | ![finalized status](https://img.shields.io/badge/Status-Finalized-green)     |
-|  002          | Report a Problem                           | ![finalized status](https://img.shields.io/badge/Status-Finalized-green)     |
-|  003          | Internationalization Static Pages          | ![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow)|        
-|  004          | Screener Intake Process                    | ![finalized status](https://img.shields.io/badge/Status-Finalized-green)     |     
+| Design Doc # | Design Doc Name                                | Design Doc Status                                                             |
+| ------------ | ---------------------------------------------- | ----------------------------------------------------------------------------- |
+| 001          | Landing Page and Content Management System     | ![finalized status](https://img.shields.io/badge/Status-Finalized-green)      |
+| 002          | Report a Problem                               | ![finalized status](https://img.shields.io/badge/Status-Finalized-green)      |
+| 003          | Internationalization Static Pages              | ![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow) |
+| 004          | Screener Intake Process                        | ![finalized status](https://img.shields.io/badge/Status-Finalized-green)      |
+| 005          | Tierd Informed Consent DataPattern             | ![draft status](https://img.shields.io/badge/Status-Draft-red)                |
+| 006          | Azure DevOps and GitHub                        | ![draft status](https://img.shields.io/badge/Status-Draft-red)                |
+| 007          | Preventing Personally Identifiable Information | ![draft status](https://img.shields.io/badge/Status-Draft-red)                |
+| 008          | Unsubscribe                                    | ![draft status](https://img.shields.io/badge/Status-Draft-red)                |
+
 ## Repositories
 
-| Repository Name           | Repository Link  🔗                       | Repository Description                    |
-|---------------------------|-------------------------------------------|-------------------------------------------|
-| Alpha-Site                | https://github.com/DTS-STN/Alpha-Site     | Next JS front end application             |
-| Alpha-Site-CMS            | https://github.com/DTS-STN/Alpha-Site-CMS | Strapi CMS application                    |
+| Repository Name | Repository Link 🔗                        | Repository Description        |
+| --------------- | ----------------------------------------- | ----------------------------- |
+| Alpha-Site      | https://github.com/DTS-STN/Alpha-Site     | Next JS front end application |
+| Alpha-Site-CMS  | https://github.com/DTS-STN/Alpha-Site-CMS | Strapi CMS application        |
