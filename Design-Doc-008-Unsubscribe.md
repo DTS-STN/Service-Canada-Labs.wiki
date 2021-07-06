@@ -8,15 +8,15 @@
 
 Authors: Kyle Meelker
 
-Reviewers: TBD
+Reviewers: Yael Berger, Product Owner
 
 ## Overview
 
-The purpose of the Alpha Site is to allow Canadian citizens the opportunity to participate in experiments that they would not normally be able to participate in. In order to do this, we need to collect some information about the user in order to tailor which experiments they are invited to. An important feature is the ability to unsubscribe from these invites when the user no longer wants to participate.
+The purpose of the Alpha Site is to allow Service Canada employees and clients the opportunity to participate in testing prototypes and user research sessions to help improve Service Canada's digital services. In order to do this, we are recruiting participants into a user research pool so we can contact them to participate in research sessions. We need to collect some information about the user in order to be able to contact them and to tailor which research they are invited to. An important feature is the ability to unsubscribe from these invites when the user no longer wants to participate or be contacted again.
 
 ## Context
 
-When a user signs up with the Alpha Site, a record is saved in a Mongo database containing some non-identifiable information, and adding them to a research pool. There are the only 4 required fields when a user signs up, but there are more optional fields which help with refining which experiments the user is invited to. So what happens when a user no longer wishes to participate in experiments or they feel that we are sending them too many emails? This document will explain how we are going to handle removing users from the research pool.
+When a user signs up with the Alpha Site, a record is saved in a Mongo database containing some non-identifiable information, and adding them to a research pool. There are the only 4 required fields when a user signs up, but there are more optional fields which help with refining which sessions the user is invited to. So what happens when a user no longer wishes to participate in experiments or they feel that we are sending them too many emails? This document will explain how we are going to handle removing users from the research pool.
 
 ## Goals and Non-Goals
 
@@ -29,7 +29,7 @@ When a user signs up with the Alpha Site, a record is saved in a Mongo database 
 
 ### Non-Goals
 
-- This will not provide a method for users to retract submitted information about experiments
+- This will not provide a method for users to retract information and feedback provided during research sessions
 
 ## Milestones
 
@@ -56,8 +56,8 @@ There is no existing solution.
 When a user signs up, four pieces of information are required:
 
 - an email address,
-- gender,
 - year of birth,
+- language preference
 - the users consent
 
 ![user signup flow](./images/design-doc-008/user-signup.png)
@@ -66,7 +66,7 @@ There are more optional fields that can help us tailor the invites to users, but
 
 ### Unsubscribing
 
-An important feature is to allow users to remove themselves from the research pool is they no longer wish to participate. There are two ways to get unsubscribed
+An important feature is to allow users to remove themselves from the research pool if they no longer wish to participate. There are two ways to get unsubscribed
 
 1. Any email communication received will have an unsubscribe link
 2. There is an unsubscribe page where a user can enter their email address to initiate the process
@@ -77,7 +77,7 @@ In the case of number 2, after a user enters their email address, an email will 
 
 ### What is this "additional information" and why are we keeping it?
 
-When a user signs up to be a participant, they may receive invites to participate in experiments where they will be encouraged to leave feedback, answer some questions about the experiment, and possibly other things. This information is important for the researchers so we don't want to delete any of it regardless of if the person who submitted it has unsubscribed from the research pool. We do this by tying the submitted information to the unique ID generated when a user signs up and not to the email address they used. This way, when the user unsubscribes and the information they provided while signing up is removed, we still have the unique ID and can track what this person thought of certain experiments without know anything about that person.
+When a user signs up to be a participant, they may receive invites to participate in research sessions where they will be encouraged to share feedback about their experience with government services, and answer some questions about the prototype. This information is important for the researchers so we don't want to delete any of it regardless of if the person who submitted it has unsubscribed from the research pool. We do this by tying the submitted information to the unique ID generated when a user signs up and not to the email address they used. This way, when the user unsubscribes and the information they provided while signing up is removed, we still have the unique ID and can track what this person thought of certain experiments without know anything about that person.
 
 ### What if a user that unsubscribes wants to participate again?
 
