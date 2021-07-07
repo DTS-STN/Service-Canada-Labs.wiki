@@ -88,7 +88,7 @@ It's _extremely_ difficult to guess a CUID even with random guessing attacks! CU
 
 #### How do you prevent spam?
 
-We will be using Google's reCAPTCHA v3 which is excellent and detecting bot behaviours based on movements of mouse and a myriad of other factors. If a user is suspected of being a bot a challenge is presented to confirm they are not. We will also present a thank you page once a user submits, meaning that one would need to navigate back in order to resubmit. This should prevent a majority of spam attacks we may receive.
+We will be using hcaptcha which is excellent and detecting bot behaviours based on movements of mouse and a myriad of other factors similar to Google's recpatcha but with more privacy. If a user is suspected of being a bot a challenge is presented to confirm they are not. We will also present a thank you page once a user submits, meaning that one would need to navigate back in order to resubmit. This should prevent a majority of spam attacks we may receive.
 
 #### What about duplicate entries?
 
