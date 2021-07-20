@@ -7,12 +7,12 @@ status of design doc:
 ![finalized status](https://img.shields.io/badge/Status-Finalized-green)
 <!-- ![archived](https://img.shields.io/badge/Status-Archived-lightgrey) -->
 
-Authors: Omar Nasr
+Authors: Omar Nasr, Paul Craig
 
 Reviewers: 
 
 - Yael Berger [May 11, 2021]
-- Paul Craig [May 13, 2021]
+- Paul Craig [May 13, 2021], [July 20, 2011]
 
 ## Overview  
 
@@ -122,7 +122,7 @@ For a period after launch, we will provide data to DECD researchers by pulling d
 5. The Administrator uploads the .CSV file (as an Excel file) to a Sharepoint location that DECD researchers have access to, overwriting the previous file, since this data is newer.
 6. The Administrator then deletes the .CSV file from their client device.
 
-Our preferred future state describes a process where we would use a serverless function to generate updated CSVs periodically, thus saving a number of steps for our Cloud Administrators. This is something we will pursue after the July 30th launch date.
+[Our preferred future state](https://github.com/DTS-STN/Alpha-Site/wiki/Design-Doc-004-Screener-Intake-Process#4-researcher-data-access-future-state) describes a process where we would use a serverless function to generate updated CSVs periodically, thus saving a number of steps for our Cloud Administrators. This is something we will pursue after the July 30th launch date.
 
 #### Is it a risk to download data locally onto client devices?
 
