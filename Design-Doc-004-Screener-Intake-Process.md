@@ -113,7 +113,7 @@ Within a JWT token there is information such as when the token expires and the u
 
 ![flow diagram of how a DECD administrator can upload verified user accounts into DECD sharepoint)](https://user-images.githubusercontent.com/2454380/126378733-d7145b50-e55d-461d-a5a3-ac5a4b5a6091.png)
 
-For a period after launch, we will provide data to DECD researchers by pulling data from our Azure CosmosDB onto client devices of our DECD cloud admins, and then uploading the formatted data into Sharepoint. The steps involved would be:
+For a period after launch, we will provide data to DECD researchers by pulling data from our Azure CosmosDB onto client devices of our DECD cloud admins, and then uploading the formatted data into Sharepoint. The steps involved are:
 
 1. A DECD Researcher or the Product Owner requests the latest data from the user intake form
 2. A DECD Cloud administrator with the mondoDB CLI installed on their client device runs a DB dump of the data in our Azure CosmosDB
@@ -122,11 +122,11 @@ For a period after launch, we will provide data to DECD researchers by pulling d
 5. The Administrator uploads the .CSV file (as an Excel file) to a Sharepoint location that DECD researchers have access to, overwriting the previous file, since this data is newer.
 6. The Administrator then deletes the .CSV file from their client device.
 
-[Our preferred future state](https://github.com/DTS-STN/Alpha-Site/wiki/Design-Doc-004-Screener-Intake-Process#4-researcher-data-access-future-state) describes a process where we would use a serverless function to generate updated CSVs periodically, thus saving a number of steps for our Cloud Administrators. This is something we will pursue after the July 30th launch date.
+[Our preferred future state](https://github.com/DTS-STN/Alpha-Site/wiki/Design-Doc-004-Screener-Intake-Process#4-researcher-data-access-future-state) describes a process where we would use a serverless function to generate updated CSVs periodically, and then researchers would be able to access the CSV without developer intervention. The future state process thus saves a number of steps for our Cloud Administrators. This is something we will pursue after the July 30th launch date.
 
 #### Is it a risk to download data locally onto client devices?
 
-Our data is rated as unclassified so there is no formal restriction blocking Administrators from downloading the data. The inconvenience here comes from adding extra steps to the process and introducing confusion, eg, if the wrong file is uploaded then researchers may not have access to the most recent data. We will prioritize removing this inefficiency as we move forward.
+Our data is rated as unclassified so there is no formal restriction blocking Administrators from downloading the data. The inconvenience here comes from adding extra steps to the process and introducing confusion (for example, if the wrong file is uploaded, then researchers may not have access to the most recent data). We will prioritize removing this inefficiency as we move forward.
 
 ### 4. Researcher Data Access (Future state)
 
