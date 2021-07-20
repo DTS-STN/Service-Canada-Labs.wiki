@@ -109,7 +109,26 @@ The first step is for a user to fill and submit a form with their email. If this
 
 Within a JWT token there is information such as when the token expires and the user's CUID that we can set such that when the token expires it's no longer valid. Since this token is only included via a link sent by email, the expiry time is short enough, and the token can't be tampered with, we are confident that it is the user that wants to perform this action. JWTs are widely used across distributed web and mobile applications. 
 
-### 3. Researcher Data Access
+### 3. Researcher Data Access (Interim)
+
+![flow diagram of how a DECD administrator can upload verified user accounts into DECD sharepoint)](https://user-images.githubusercontent.com/2454380/126378733-d7145b50-e55d-461d-a5a3-ac5a4b5a6091.png)
+
+For a period after launch, we will provide data to DECD researchers by pulling data from our Azure CosmosDB onto client devices of our DECD cloud admins, and then uploading the formatted data into Sharepoint. The steps involved would be:
+
+1. A DECD Researcher or the Product Owner requests the latest data from the user intake form
+2. A DECD Cloud administrator with the mondoDB CLI installed on their client device runs a DB dump of the data in our Azure CosmosDB
+3. The Administrator runs a script locally to iterate through the rows, only including those who have been verified
+4. The script outputs a .CSV file, saved on the Administrator's device
+5. The Administrator uploads the .CSV file (as an Excel file) to a Sharepoint location that DECD researchers have access to, overwriting the previous file, since this data is newer.
+6. The Administrator then deletes the .CSV file from their client device.
+
+Our preferred future state describes a process where we would use a serverless function to generate updated CSVs periodically, thus saving a number of steps for our Cloud Administrators. This is something we will pursue after the July 30th launch date.
+
+#### Is it a risk to download data locally onto client devices?
+
+Our data is rated as unclassified so there is no formal restriction blocking Administrators from downloading the data. The inconvenience here comes from adding extra steps to the process and introducing confusion, eg, if the wrong file is uploaded then researchers may not have access to the most recent data. We will prioritize removing this inefficiency as we move forward.
+
+### 4. Researcher Data Access (Future state)
 
 ![architecture and flow diagram of how a researcher can access user data](./images/design-doc-004/userresearch.png)
 
@@ -130,6 +149,16 @@ You can think of it as basically a cloud filesystem sort of like Sharepoint wher
 ## Testability, Monitoring and Alerting 
 
 Azure alerting and logging has all been set up in the cloud. This solution leverages that infrastructure so that any errors or performance issues can be addressed. 
+
+## Additional Impacts
+
+* PII may be accidentally provided since there is no mechanism that can be implemented to filter this out?
+
+
+## Open Questions 
+
+1) How will PII be handled ? Is a disclaimer enough ? What if we find PII in our data, do we have protocols to dispense ? 
+
 
 ## Additional Impacts
 
