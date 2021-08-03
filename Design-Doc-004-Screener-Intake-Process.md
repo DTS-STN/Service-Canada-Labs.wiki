@@ -109,42 +109,25 @@ The first step is for a user to fill and submit a form with their email. If this
 
 Within a JWT token there is information such as when the token expires and the user's CUID that we can set such that when the token expires it's no longer valid. Since this token is only included via a link sent by email, the expiry time is short enough, and the token can't be tampered with, we are confident that it is the user that wants to perform this action. JWTs are widely used across distributed web and mobile applications. 
 
-### 3. Researcher Data Access (Interim)
-
-![flow diagram of how a DECD administrator can upload verified user accounts into DECD sharepoint)](https://user-images.githubusercontent.com/2454380/126378733-d7145b50-e55d-461d-a5a3-ac5a4b5a6091.png)
-
-For a period after launch, we will provide data to DECD researchers by pulling data from our Azure CosmosDB onto client devices of our DECD cloud admins, and then uploading the formatted data into Sharepoint. The steps involved are:
-
-1. A DECD Researcher or the Product Owner requests the latest data from the user intake form
-2. A DECD Cloud administrator with the mondoDB CLI installed on their client device runs a DB dump of the data in our Azure CosmosDB
-3. The Administrator runs a script locally to iterate through the rows, only including those who have been verified
-4. The script outputs a .CSV file, saved on the Administrator's device
-5. The Administrator uploads the .CSV file (as an Excel file) to a Sharepoint location that DECD researchers have access to, overwriting the previous file, since this data is newer.
-6. The Administrator then deletes the .CSV file from their client device.
-
-[Our preferred future state](https://github.com/DTS-STN/Alpha-Site/wiki/Design-Doc-004-Screener-Intake-Process#4-researcher-data-access-future-state) describes a process where we would use a serverless function to generate updated CSVs periodically, and then researchers would be able to access the CSV without developer intervention. The future state process thus saves a number of steps for our Cloud Administrators. This is something we will pursue after the July 30th launch date.
-
-#### Is it a risk to download data locally onto client devices?
-
-Our data is rated as unclassified so there is no formal restriction blocking Administrators from downloading the data. The inconvenience here comes from adding extra steps to the process and introducing confusion (for example, if the wrong file is uploaded, then researchers may not have access to the most recent data). We will prioritize removing this inefficiency as we move forward.
-
-### 4. Researcher Data Access (Future state)
+### 3. Researcher Data Access
 
 ![architecture and flow diagram of how a researcher can access user data](./images/design-doc-004/userresearch.png)
 
-So now comes the question of how a researcher is supposed to access user records. We need a secure way to do it such that only those that have authority to access the data are able to do so. To solve this we will use our Azure cloud's integration with Active Directory as well as IAM rules on our resource group to only allow researchers read only access to a CSV extract generated once 24 hours via a serverless azure function.
+One of the main purposes of Service Canada Labs is to let researchers invite participants to test new ideas, but the researchers may be looking for specific kinds of users. We need a way to give the researchers a list of participants, so they can invite users who qualify for whichever specific project they are looking for. Originally, the idea was to create a Python serverless function that would scrape the database, convert the data to a .csv, and save the file in an Azure Storage Account. However, that turned into more work than we were willing to take on with a release date that was approaching quickly. The new idea uses tools that we are already using meaning that no new infrastructure is necessary and no one needs permissions to read from the production database or storage account anymore.
 
-#### Why serverless?
+## Azure DevOps
 
-Serverless just means that we don't have to deal with any of the underlying compute (servers in cloud terms), deploying and running code on them, or scaling out. It means we can deploy a small function to run on a timed schedule in a few clicks! This makes a serverless function an excellent use case for exactly what we need to do: generate a CSV extract of the database to push to the Azure Storage Account every 24h.
+We set up a pipeline in Azure Pipelines (a feature of Azure DevOps) that will run every day at midnight. This pipeline is just a bash script that uses curl to hit an api endpoint in our site (/api/generate-csv). The endpoint is protected by verifying an Authorization header in the request so that only the pipeline can trigger what the api endpoint does. The endpoint is fairly straight forward:
 
-### Why Python ?
+1. It gets all users that have verified their email addresses,
+2. Converts the data into a .csv,
+3. Uses Notify to send the .csv as an attachment to experience@servicecanada.ca
 
-Python is well geared to deal with data as it has some excellent libraries such as [Pandas](https://pandas.pydata.org/) to easily pull out data and generate a CSV. This will only be a small function (<50 lines) so it is not a significant part of the codebase.
+From the Service Canada Labs inbox, the .csv is placed into a sharepoint folder that the researchers have access to.
 
-### What is an Azure Storage Container?
+## Security
 
-You can think of it as basically a cloud filesystem sort of like Sharepoint wheree you can securely upload files for users that have access download them. The generated CSV will be pushed here and the researchers will have read-only access. Note that only the previous days' extract will be deleted once the new one is generated.
+As mentioned above, the api endpoint will only execute the function if the incoming request contains the correct authorization header. This prevents anyone from spamming emails to the inbox since they will receive an HTTP 403 error when making a request to the endpoint.
 
 ## Testability, Monitoring and Alerting 
 
