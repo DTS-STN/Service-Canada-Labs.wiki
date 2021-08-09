@@ -8,7 +8,7 @@ We create a release and deploy it to production through the following steps:
 
 ### 1) Update documentation
 
-- Create version entry in changelog, and add unreleased changes to it
+- Create version entry in CHANGELOG.md, and add unreleased changes to it
 - Update version number in package.json and package-lock.json
 
 ### 2) Create version commit
