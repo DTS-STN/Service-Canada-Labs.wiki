@@ -35,3 +35,5 @@ b) If you are a repo admin, commit directly to main with the same commit message
 3. When build is complete, go the Azure Portal and enter the production subscription SCLabs resource group.
 4. Select the Service Canada Labs app service resource and swap the container from staging slot into production slot.
 5. New build should now be running at the production URL
+
+More documentation here: https://014gc.sharepoint.com/:w:/r/sites/DECD/_layouts/15/Doc.aspx?sourcedoc=%7B3f4b93ba-26ed-4a98-b44f-04d05c771ec6%7D&action=edit&wdPid=6a83be5f&cid=b3353d2d-fc7d-4669-b3b7-bb6eea6a5485
