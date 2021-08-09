@@ -23,9 +23,10 @@ b) If you are a repo admin, commit directly to main with the same commit message
 
 1. Go to "Releases" on Github and draft a new release
 2. The "Tag version" box is where we put the release version number in the format "v1.2.4".
-3. "Release title" should be the version number in the previously mentioned format.
-4. Release description can be the changes copy-pasted from the changelog.
-5. Submitting with "Publish release" will trigger the production pipeline
+3. Ensure the tag is pointing at the commit you want to create the build for.
+4. "Release title" should be the version number in the previously mentioned format.
+5. Release description can be the changes copy-pasted from the changelog.
+6. Submitting with "Publish release" will trigger the production pipeline
 
 ### 4) Build and deploy new release to production
 
