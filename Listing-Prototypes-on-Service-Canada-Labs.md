@@ -1,5 +1,22 @@
 Service Canada Labs provides a catalogue of new and in-development experiences, so that we can collect feedback on them as early into the process as possible. However, ‘releasing’ prototypes is not something that is common in government, so there aren’t a lot of established precedents around this. The following document describes how prototypes can be “released” and listed on Service Canada Labs.
 
+## Table of Contents
+
+- [How it will appear to Canadians](https://github.com/DTS-STN/Alpha-Site/wiki/Listing-Prototypes-on-Service-Canada-Labs#how-it-will-appear-to-canadians)
+  - [What about click-through wireframes?](https://github.com/DTS-STN/Alpha-Site/wiki/Listing-Prototypes-on-Service-Canada-Labs#what-about-click-through-wireframes-using-invisionfigma)
+- [Prototype guardrails](https://github.com/DTS-STN/Alpha-Site/wiki/Listing-Prototypes-on-Service-Canada-Labs#prototype-guardrails)
+  - [Feedback mechanisms](https://github.com/DTS-STN/Alpha-Site/wiki/Listing-Prototypes-on-Service-Canada-Labs#feedback-mechanisms)
+- [Releasing “live” prototypes](https://github.com/DTS-STN/Alpha-Site/wiki/Listing-Prototypes-on-Service-Canada-Labs#releasing-live-prototypes)
+  - [Web hosting](https://github.com/DTS-STN/Alpha-Site/wiki/Listing-Prototypes-on-Service-Canada-Labs#web-hosting)
+  - [Application architecture](https://github.com/DTS-STN/Alpha-Site/wiki/Listing-Prototypes-on-Service-Canada-Labs#application-architecture)
+  - [Domain names](https://github.com/DTS-STN/Alpha-Site/wiki/Listing-Prototypes-on-Service-Canada-Labs#domain-names)
+- [General workflow](https://github.com/DTS-STN/Alpha-Site/wiki/Listing-Prototypes-on-Service-Canada-Labs#general-workflow)
+  - [Development release practices](https://github.com/DTS-STN/Alpha-Site/wiki/Listing-Prototypes-on-Service-Canada-Labs#development-release-practices)
+  - [Automated tests](https://github.com/DTS-STN/Alpha-Site/wiki/Listing-Prototypes-on-Service-Canada-Labs#automated-tests)
+  - [Code reviews](https://github.com/DTS-STN/Alpha-Site/wiki/Listing-Prototypes-on-Service-Canada-Labs#code-reviews)
+  - [Accessibility scans](https://github.com/DTS-STN/Alpha-Site/wiki/Listing-Prototypes-on-Service-Canada-Labs#accessibility-scans)
+  - [Bilingualism](https://github.com/DTS-STN/Alpha-Site/wiki/Listing-Prototypes-on-Service-Canada-Labs#bilingualism)
+
 ## How it will appear to Canadians
 
 As a user browsing Service Canada Labs, I will be able to see all of the currently-existing prototypes [on the “projects” page](https://alpha.service.canada.ca/projects). A given project may link directly to a functional coded prototype or link to a “project description” page (similar to a blog post). Project description pages outline the goal of the project and may also link to its functional coded prototype.
@@ -78,11 +95,11 @@ The general workflow for each prototype should broadly align to the process defi
 
 Teams are expected to have a backlog of features, an indication of what is currently being worked on, a code review process, an automated pipeline to build a container, and a manual process before the production application is merged. This is described in more detail below:
 
-#### Development Release Practices  
+### Development Release Practices  
 
 Feature development follows [a trunk-based development workflow](https://cloud.google.com/architecture/devops/devops-tech-trunk-based-development). The main branch has the most up-to-date code and is always production-ready. When starting a new feature (or a bugfix, etc.), a new branch is created from the tip of the main branch. Once the work is complete, the feature is merged back into main via a Pull Request (PR). PRs must pass a series of automated tests (unit tests, linting, etc), as well as a manual review by another developer. After the automated tests pass and the PR is approved, the code is merged into main and the feature branch is deleted. The main branch is protected from direct pushes or force pushes — pull requests are mandatory. 
 
-#### Automated tests 
+### Automated tests 
 Prototypes tend to be more volatile and are more risk tolerant than live services. Therefore, we are interested in tests that are easy to set up and configure.
 
 At a minimum, automated tests should include:
@@ -94,7 +111,7 @@ At a minimum, automated tests should include:
 
 Additionally, [GitHub automatically scans public repositories for known secrets](https://docs.github.com/en/code-security/secret-security/about-secret-scanning#about-secret-scanning-for-public-repositories) accidentally committed. 
 
-#### Code reviews 
+### Code reviews 
 All developers are expected to be able to review each other's code, outside of a handful of specialized skillsets (e.g., terraform configuration). Code reviews are mandatory on teams with 2 or more developers.
 
 ### Accessibility scans
