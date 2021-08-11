@@ -92,11 +92,11 @@ Similar to site hosting, the domain name is often not important for end users tr
 
 ### Preventing search engine indexing
 
-Service Canada Labs is indexed, but we don’t want the prototypes themselves to be indexed by search engines, otherwise people discover them on Google and start using them without noticing they are prototypes. To quote @neilmispelaar:
+Service Canada Labs is indexed, but we don’t want the prototypes themselves to be indexed by search engines, otherwise people discover them on Google and start using them without noticing they are prototypes. To quote [@neilmispelaar](https://github.com/neilmispelaar):
 
 > It could confuse users coming from Search Engines and landing directly on the prototypes - they wouldn’t have the context of the product description pages to help them in their experience - worse still, they might think it's an actual official Canada.ca page (banner blindness is real)
 
-To prevent indexing, prototypes should return a (`User-agent: *; Disallow: /`) response from the `/robots.txt` path (you can see [an example "disallow all" response on the SC Labs development site](https://alphasite.dts-stn.com/robots.txt)) , or use one of the other strategies described on [this blog post about preventing search engine indexing](https://www.ilfusion.com/how-to-prevent-google-from-indexing-certain-web-pages).
+To prevent indexing, prototypes should return a (`User-agent: *; Disallow: /`) response from the `/robots.txt` path (you can see [an example "disallow all" response on the SC Labs development site](https://alphasite.dts-stn.com/robots.txt)), or use one of the other strategies described on [this garish but accurate blog post about preventing search engine indexing](https://www.ilfusion.com/how-to-prevent-google-from-indexing-certain-web-pages).
 
 ## General workflow
 
