@@ -10,6 +10,7 @@ Service Canada Labs provides a catalogue of new and in-development experiences, 
   - [Web hosting](https://github.com/DTS-STN/Alpha-Site/wiki/Listing-Prototypes-on-Service-Canada-Labs#web-hosting)
   - [Application architecture](https://github.com/DTS-STN/Alpha-Site/wiki/Listing-Prototypes-on-Service-Canada-Labs#application-architecture)
   - [Domain names](https://github.com/DTS-STN/Alpha-Site/wiki/Listing-Prototypes-on-Service-Canada-Labs#domain-names)
+  - [Preventing search engine indexing](https://github.com/DTS-STN/Alpha-Site/wiki/Listing-Prototypes-on-Service-Canada-Labs#preventing-search-engine-indexing)
 - [General workflow](https://github.com/DTS-STN/Alpha-Site/wiki/Listing-Prototypes-on-Service-Canada-Labs#general-workflow)
   - [Development release practices](https://github.com/DTS-STN/Alpha-Site/wiki/Listing-Prototypes-on-Service-Canada-Labs#development-release-practices)
   - [Automated tests](https://github.com/DTS-STN/Alpha-Site/wiki/Listing-Prototypes-on-Service-Canada-Labs#automated-tests)
@@ -89,6 +90,14 @@ Applications will be linked to under a subdomain of `alpha.service.canada.ca`. E
 
 Similar to site hosting, the domain name is often not important for end users trying out prototypes. In fact, it may arguably be an advantage not to use a `canada.ca` subdomain, as it signals to users that this is not a functioning service. However, current ESDC release assumptions require a `canada.ca` subdomain be used, and since we are in a production cloud environment anyway, we may as well. We are able to create subdomains under the `alpha.service.canada.ca` URL, so URLs should follow the pattern `app-name.alpha.service.canada.ca`.
 
+### Preventing search engine indexing
+
+Service Canada Labs is indexed, but we don’t want the prototypes themselves to be indexed by search engines, otherwise people discover them on Google and start using them without noticing they are prototypes. To quote @neilmispelaar:
+
+> It could confuse users coming from Search Engines and landing directly on the prototypes - they wouldn’t have the context of the product description pages to help them in their experience - worse still, they might think it's an actual official Canada.ca page (banner blindness is real)
+
+To prevent indexing, prototypes should return a (`User-agent: *; Disallow: /`) response from the `/robots.txt` path (you can see [an example "disallow all" response on the SC Labs development site](https://alphasite.dts-stn.com/robots.txt)) , or use one of the other strategies described on [this blog post about preventing search engine indexing](https://www.ilfusion.com/how-to-prevent-google-from-indexing-certain-web-pages).
+
 ## General workflow
 
 The general workflow for each prototype should broadly align to the process defined by the SC Labs site itself.
@@ -115,7 +124,7 @@ Additionally, [GitHub automatically scans public repositories for known secrets]
 All developers are expected to be able to review each other's code, outside of a handful of specialized skillsets (e.g., terraform configuration). Code reviews are mandatory on teams with 2 or more developers.
 
 ### Accessibility scans
-All prototype teams must submit a request for an accessibility scan before listing themselves on the SC Labs site, and prioritize results from accessibility audits when they are received. 
+At least one accessibility audit is required for any live release at ESDC. All prototype teams must submit a request for an accessibility scan, and prioritize results from accessibility audits when they are received. A prototype can only be listed on SC Labs after at least one audit has been performed and resulting issues have been addressed.
 
 ### Bilingualism
 All prototypes must be fully bilingual to be listed on Service Canada Labs. This includes alt text, meta tags, and any screen reader-specific text. 
