@@ -9,8 +9,7 @@ Reviewers: [Name of who reviewed this Design Doc and when]
 
 ## Overview  
 
-In order to receive feedback from the prototypes listed on Service Canada Labs, we will provide a feedback API (a POST route) for prototypes to send user feedback to. Our feedback endpoint will accept a text string (this should be user feedback typed into a textarea), as well as a variable that identifies the submitting application. Successful feedback submissions will use Notify to send an email to experience@servicecanada.gc.ca, which will be monitored by the Service Canada Labs team.
-
+In order to receive feedback from [the prototypes listed on Service Canada Labs](https://alpha.service.canada.ca/projects), we will provide a feedback API (a POST route) for prototypes to send user feedback to. Our feedback endpoint will accept a text string (this should be user feedback typed into a textarea), as well as a variable that identifies the submitting application. Successful feedback submissions will use Notify to send an email to experience@servicecanada.gc.ca, which will be monitored by the Service Canada Labs team.
 
 ## Context
 
@@ -35,7 +34,10 @@ The existing solution would be using the contact link on SC Labs about page and 
 
 ## Proposed Solution 
 
-We will receive user feedback the same way that we receive “Report a Problem” submissions: a user-facing form will submit to an API route for data validation, and valid submissions will be emailed to a monitored ESDC email via GC Notify. The primary difference between user feedback and Report a Problem is that prototypes will be expected to send user feedback to SC Labs’ feedback API route.
+We will receive user feedback the same way that we receive “Report a Problem” submissions ([Design Doc for Report a Problem](https://github.com/DTS-STN/Alpha-Site/wiki/Design-Doc-002-Report-A-Problem)): a user-facing form will submit to an API route for data validation, and valid submissions will be emailed to a monitored ESDC email via GC Notify. The primary difference between user feedback and Report a Problem is that prototypes will be expected to send user feedback to SC Labs’ feedback API route.
+
+<img width="1000" src="https://user-images.githubusercontent.com/2454380/129123953-53fced35-42f1-41c3-a05c-8ef3593454f6.png" alt="Diagram of submitting feedback on SC Labs" />
+
 
 ### API route
 
@@ -84,7 +86,7 @@ The prototype team will not receive user feedback data.
 </form>
 ```
 
-![Feedback diagram 2](https://user-images.githubusercontent.com/2454380/129123622-3b7569b0-5591-4146-b44d-1417e737ce02.png)
+<img width="1000" src="https://user-images.githubusercontent.com/2454380/129123622-3b7569b0-5591-4146-b44d-1417e737ce02.png" alt="Diagram of submitting feedback from a prototype" />
 
 
 ## Testability, Monitoring and Alerting 
