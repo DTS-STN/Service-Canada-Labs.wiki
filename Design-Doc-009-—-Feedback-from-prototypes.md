@@ -60,6 +60,16 @@ On the react/client side of things a form would be set up with the `action` attr
 
 On a successful submission, the form would show a thank you message in the language of the user (english/french). The data would then be sent to GC Notify, to be emailed to a monitored Service Canada inbox.
 
+#### Feedback widget designs
+
+The following proposed designs can be found in [the Figma diagrams for SC Labs](https://www.figma.com/file/t5uDkPa86nsS3ssFESX2Em/BDM-DECD-Alpha-Site?node-id=3348%3A44). (Click to expand)
+
+| feedback widget: closed | feedback widget: open | feedback widget: after submission |
+|-------------------------|-----------------------|-----------------------------------|
+|   a bolded callout in the site banner        |   a section opens underneath containing a textarea                    |         after submitting, the user gets a thank you message               |
+|    <a href="https://user-images.githubusercontent.com/2454380/129204613-ca8e3de1-191a-4b87-ab5e-528c0bbe1630.png" target="_blank"><img src="https://user-images.githubusercontent.com/2454380/129204613-ca8e3de1-191a-4b87-ab5e-528c0bbe1630.png" /></a>       |         <a href="https://user-images.githubusercontent.com/2454380/129204618-f8b469b0-74cc-4210-adc8-85caacf9b78a.png" target="_blank"><img alt="Screen Shot 2021-08-12 at 09 16 29" src="https://user-images.githubusercontent.com/2454380/129204618-f8b469b0-74cc-4210-adc8-85caacf9b78a.png"></a>      |     <a href="https://user-images.githubusercontent.com/2454380/129204621-613944e2-b67d-4629-a954-fbc6c4374996.png" target="_blank"><img alt="Screen Shot 2021-08-12 at 09 16 39" src="https://user-images.githubusercontent.com/2454380/129204621-613944e2-b67d-4629-a954-fbc6c4374996.png"></a> |
+
+
 ### GC Notify 
 
 GC Notify is a SaaS service that allows you to send traditional emails to a specific address. Data captured by the user feedback widget will be sent to Notify, which will email the feedback an ESDC inbox. 
