@@ -36,7 +36,7 @@ The existing solution would be using the contact link on SC Labs about page and 
 
 We will receive user feedback the same way that we receive “Report a Problem” submissions ([Design Doc for Report a Problem](https://github.com/DTS-STN/Alpha-Site/wiki/Design-Doc-002-Report-A-Problem)): a user-facing form will submit to an API route for data validation, and valid submissions will be emailed to a monitored ESDC email via GC Notify. The primary difference between user feedback and Report a Problem is that prototypes will be expected to send user feedback to SC Labs’ feedback API route.
 
-<img width="1000" src="https://user-images.githubusercontent.com/2454380/129123953-53fced35-42f1-41c3-a05c-8ef3593454f6.png" alt="Diagram of submitting feedback on SC Labs" />
+<a href="https://user-images.githubusercontent.com/2454380/129123953-53fced35-42f1-41c3-a05c-8ef3593454f6.png" target="_blank"><img width="1000" src="https://user-images.githubusercontent.com/2454380/129123953-53fced35-42f1-41c3-a05c-8ef3593454f6.png" alt="Diagram of submitting feedback on SC Labs" /></a>
 
 
 ### API route
@@ -86,7 +86,7 @@ The prototype team will not receive user feedback data.
 </form>
 ```
 
-<img width="1000" src="https://user-images.githubusercontent.com/2454380/129123622-3b7569b0-5591-4146-b44d-1417e737ce02.png" alt="Diagram of submitting feedback from a prototype" />
+<a href="https://user-images.githubusercontent.com/2454380/129123622-3b7569b0-5591-4146-b44d-1417e737ce02.png" target="_blank"><img width="1000" src="https://user-images.githubusercontent.com/2454380/129123622-3b7569b0-5591-4146-b44d-1417e737ce02.png" alt="Diagram of submitting feedback from a prototype" /></a>
 
 
 ## Testability, Monitoring and Alerting 
