@@ -52,12 +52,14 @@ Prototypes developed by DECD and listed on Service Canada Labs will follow the f
 
 ### Feedback mechanisms
 
-The feedback mechanism that makes sense for a given prototype depends on several factors, including the team size, the prototype’s “life stage”, and how much effort each option entails.
+We would like to provide a consistent feedback experience across all prototypes, using a feedback widget in the site header (described in the [Feedback from prototypes Design Document](https://github.com/DTS-STN/Alpha-Site/wiki/Design-Doc-009-%E2%80%94-Feedback-from-prototypes)).
 
-Options include: 
-- Including a “contact us” email address
-- Including a link to a Microsoft Form
-- Including a collapsible feedback widget with an open text area that users can “submit”, which will use Notify to send an email to “experience@servicecanada.gc.ca”
+Product teams will be asked to create a local version of a collapsible feedback widget with an open text area that users can “submit”, which submits a POST request to an API hosted by SC Labs. 
+
+- An unsuccessful form submission will return an error message, to be handled by local validation. 
+- A successful form submission will return some kind of “thank you” confirmation message, either on a separate page or as an on-page update, and an email will be sent to “experience@servicecanada.gc.ca” via Notify.
+
+Prototypes teams will not see submitted user feedback directly, but can ask the SC Labs administrator for feedback relating to their prototype.
 
 ## Releasing “live” prototypes 
 
