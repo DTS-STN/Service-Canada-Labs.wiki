@@ -74,12 +74,17 @@ For end users, the specific web hosting we use is not relevant — however, as a
 
 ### Application architecture 
 
-The two approved architectures we are currently able to release under are 
+It is recommended to contact the Digital Technology Solutions Site Reliability Engineering Team to discuss the goals and requirements of your prototype. The SRE team will work with you to ensure your prototype's deployment architecture is sound and will conform to the aforementioned guardrails. There are currently two approved architectures for deploying to the prototype environment as identified below.
 
-1. Using Azure AppService 
-2. Using Azure Kubernetes Service (AKS)
+#### Azure AppService ####
 
-Other cloud deployment strategies that are not yet assessed or approved by BDM architecture will result in significant delays, the costs of which are not worth paying for our small prototypes. 
+The SRE team has created templates written in Terraform that will allow developer teams wanting full infrastructure control. Developer teams choosing this model must understand that they will be responsible for end-to-end deployment of their application and infrastructure with this model. Any deviations from the templates will be required to be re-assessed by BDM Architecture and IT Security, and may be subject to other delays. Developer teams will be responsible for firewalls, SSL certificates, and ingress security.
+
+#### Azure Kubernetes Service (AKS) ####
+
+The SRE team provides fully secure and assessed development and prototype environments using Azure Kubernetes Service. Using this environment will offload virtually all infrastructure requirements and guardrails to the SRE team, allowing developers to concentrate on application delivery. Additionally, hosting under the AKS infrastructures automatically provides your application with SSL connectivity, backups, full stack monitoring, and dashboard utilities. This is the fastest way to host your application and is suitable for anything from static website to complex application architectures requiring databases and APIs. 
+
+While the SRE team is actively researching new deployment architectures, at the moment other cloud deployment strategies that are not yet assessed or approved by BDM architecture will result in significant delays, the costs of which are not worth paying for our small prototypes. 
 
 In order to run in our Azure hosting environment, all prototypes must be containerized: that is, applications must be possible to run as one or more Docker containers. For most applications, this is worth doing anyway, as containerized applications are portable across environments, so it means applications are more resilient.
 
