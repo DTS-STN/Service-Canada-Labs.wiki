@@ -82,7 +82,7 @@ The SRE team has created templates written in Terraform that will give developer
 
 #### Azure Kubernetes Service (AKS) ####
 
-The SRE team provides fully secure and assessed development and prototype environments using Azure Kubernetes Service. Using this environment will offload virtually all infrastructure requirements and guardrails to the SRE team, allowing developers to concentrate on application delivery. Additionally, hosting under the AKS infrastructures automatically provides your application with SSL connectivity, backups, full stack monitoring, and dashboard utilities. This is the fastest way to host your application and is suitable for anything from static website to complex application architectures requiring databases and APIs. 
+The SRE team provides fully secure and assessed development and prototype environments using Azure Kubernetes Service. Using this architecture will offload virtually all infrastructure requirements and guardrails to the SRE team, allowing developers to concentrate on application delivery. Additionally, hosting under the AKS infrastructures automatically provides your application with SSL connectivity, backups, full stack monitoring, and dashboard utilities. This is the fastest way to host your application and is suitable for anything from static websites to complex application architectures requiring databases and APIs. 
 
 While the SRE team is actively researching new deployment architectures, at the moment other cloud deployment strategies that are not yet assessed or approved by BDM architecture will result in significant delays, the costs of which are not worth paying for our small prototypes. 
 
