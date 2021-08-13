@@ -78,7 +78,7 @@ It is recommended to contact the Digital Technology Solutions Site Reliability E
 
 #### Azure AppService ####
 
-The SRE team has created templates written in Terraform that will allow developer teams wanting full infrastructure control. Developer teams choosing this model must understand that they will be responsible for end-to-end deployment of their application and infrastructure with this model. Any deviations from the templates will be required to be re-assessed by BDM Architecture and IT Security, and may be subject to other delays. Developer teams will be responsible for firewalls, SSL certificates, and ingress security.
+The SRE team has created templates written in Terraform that will give developer teams full infrastructure control. Developer teams choosing this model must understand that they will be responsible for end-to-end deployment of their application and infrastructure with this model. Any deviations from the templates will be required to be re-assessed by BDM Architecture and IT Security, and may be subject to other delays. Developer teams will be responsible for firewalls, SSL certificates, and ingress security.
 
 #### Azure Kubernetes Service (AKS) ####
 
