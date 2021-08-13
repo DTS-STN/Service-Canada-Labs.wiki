@@ -74,7 +74,7 @@ For end users, the specific web hosting we use is not relevant — however, as a
 
 ### Application architecture 
 
-It is recommended to contact the Digital Technology Solutions Site Reliability Engineering Team to discuss the goals and requirements of your prototype. The SRE team will work with you to ensure your prototype's deployment architecture is sound and will conform to the aforementioned guardrails. There are currently two approved architectures for deploying to the prototype environment as identified below.
+It is recommended to contact the Digital Technology Solutions Site Reliability Engineering Team to discuss the goals and requirements of your prototype. The SRE team will work with you to ensure your prototype's deployment architecture is sound and will conform to the aforementioned guardrails. There are currently two BDM approved architectures for deploying to the prototype environment as identified below. If you would like to use a different architecture then you will need to be prepared to work with the BDM architecture and IT security assessors to obtain approval to deploy your prototypes on SC Labs.
 
 #### Azure AppService ####
 
