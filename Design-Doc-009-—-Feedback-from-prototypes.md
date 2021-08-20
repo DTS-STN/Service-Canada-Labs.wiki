@@ -9,7 +9,7 @@ Reviewers: [Name of who reviewed this Design Doc and when]
 
 ## Overview  
 
-In order to receive feedback from [the prototypes listed on Service Canada Labs](https://alpha.service.canada.ca/projects), we will provide a feedback API (a POST route) for prototypes to send user feedback to. Our feedback endpoint will accept a text string (this should be user feedback typed into a textarea), as well as a variable that identifies the submitting application. Successful feedback submissions will use Notify to send an email to experience@servicecanada.gc.ca, which will be monitored by the Service Canada Labs team.
+In order to receive feedback from [the prototypes listed on Service Canada Labs](https://alpha.service.canada.ca/projects), we will provide a feedback API (a POST route) for prototypes to send user feedback to. Our feedback endpoint will accept a text string (this should be user feedback typed into a textarea), a variable that identifies the submitting application, and the URL of the page the user was on when they submitted the feedback. Successful feedback submissions will use Notify to send an email to experience@servicecanada.gc.ca, which will be monitored by the Service Canada Labs team.
 
 ## Context
 
