@@ -220,9 +220,7 @@ The first step is for a user to fill and submit a form with their email. If this
 
 ## Future Release 
 
-
 ## Testability, Monitoring and Alerting
-How will this solution be tested, once in production how will things be supported and how alerts will be sent out when things go wrong
 
 ## Additional Impacts
 
