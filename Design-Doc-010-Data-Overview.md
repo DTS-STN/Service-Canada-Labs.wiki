@@ -52,8 +52,7 @@ End Date: [ TBD ]
 
 ## Data Flow & Access  
 
-
-![Service Canada Labs MVP Data Flow & Access diagram ](file:///C:/Users/yael.berger/Downloads/Data%20Flow.png)
+![](file:///C:/Users/yael.berger/Downloads/Data%20Flow.png)
  
 
 ## Web Analytics  
