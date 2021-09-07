@@ -52,7 +52,7 @@ End Date: [ TBD ]
 
 ## Data Flow & Access  
 
-![](file:///C:/Users/yael.berger/Downloads/Data%20Flow.png)
+![Data Flow](https://user-images.githubusercontent.com/78002474/132369515-dd5b9430-1865-4d80-9c7e-9ce957e314b2.png)
  
 
 ## Web Analytics  
@@ -175,7 +175,8 @@ The unsubscribe form is hosted [here ](https://alpha.service.canada.ca/unsubscri
  
 ## User Signup Data Dictionary 
 
-![Service Canada Labs User Signup Data Dictionary](file:///C:/Users/yael.berger/Downloads/Data%20Dictionary.png)
+![Data Dictionary](https://user-images.githubusercontent.com/78002474/132369612-618f813d-1bfd-4063-b82a-166017a721b5.png)
+
 
 While it's definitely possible to use a traditional SQL DB here, a NoSQL database does not require a schema. Thus, we can modify, add, or delete fields on any user record without having to perform database migrations, which saves us some admin overhead. Our data is not relational in any way, (i.e. not more than one normalized table) thus we will ourselves time by not strictly defining a schema or worrying about data migrations. 
 
@@ -214,7 +215,7 @@ The first step is for a user to fill and submit a form with their email. If this
 ## MVP Data Mapping & Stewardship 
 
 
-![Service Canada Labs MVP Data Mapping & Stewardship](file:///C:/Users/yael.berger/Downloads/Data%20Map.png)
+![Data Map](https://user-images.githubusercontent.com/78002474/132369665-c53a147c-4a6f-44ed-b2da-53f925874bd5.png)
  
 
 ## Future Release 
