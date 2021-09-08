@@ -174,7 +174,7 @@ The unsubscribe form is hosted [here ](https://alpha.service.canada.ca/unsubscri
  
 ## User Signup Data Dictionary 
 
-![Data Dictionary](https://user-images.githubusercontent.com/78002474/132369612-618f813d-1bfd-4063-b82a-166017a721b5.png)
+![Data Dictionary](https://user-images.githubusercontent.com/31868510/132546962-7074a3d2-d719-4709-b7c3-febeea73a2f3.png)
 
 
 While it's definitely possible to use a traditional SQL DB here, a NoSQL database does not require a schema. Thus, we can modify, add, or delete fields on any user record without having to perform database migrations, which saves us some admin overhead. Our data is not relational in any way, (i.e. not more than one normalized table) thus we will ourselves time by not strictly defining a schema or worrying about data migrations. 
