@@ -52,8 +52,7 @@ End Date: [ TBD ]
 
 ## Data Flow & Access  
 
-![Data Flow](https://user-images.githubusercontent.com/78002474/132369515-dd5b9430-1865-4d80-9c7e-9ce957e314b2.png)
- 
+![Data Flow](https://user-images.githubusercontent.com/31868510/132546470-cd4bf5ef-d126-48d1-8b0b-58b02c2f6478.png)
 
 ## Web Analytics  
 
