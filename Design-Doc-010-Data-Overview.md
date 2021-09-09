@@ -78,80 +78,20 @@ Users who give feedback are warned that:
 
 * Their feedback is confidential and anonymous 
 
- 
+Prototype feedback will be organized per prototype. Feedback will be organized by: 
 
-## Qualitative Feedback Flow 
+* Date 
 
-Grab qualitative data from Inbox data store (TBD) and store in central repository on DECD SharePoint 
+* Language 
 
-Inbox: experience@servicecanada.gc.ca 
+* Comment 
 
-Who has access to this inbox? 
+* Sentiment (scale or/and descriptor)(manual) 
 
-Data store options 
+* Key phrases/themes (manual) 
 
-CSV in SharePoint (ideal but need to determine feasibility) 
+If a comment is in a language other than English or French, omit any personal information, translate the comment in English and French using an unofficial tool (e.g. DeepL), add to the repository, and make a note stating the comment’s original language.  
 
-CSV in Azure data storage container (definitely feasible) 
-
-Central repository: (link TBD) 
-
- 
-
-PROCESS: Options for getting feedback from InboxData store > Spreadsheet: 
-
-Power Automate (which would work with Excel spreadsheet in SharePoint) 
-
-VBA Script in Excel – essentially, script would say “go to inbox, get emails with X subject line, use Regex to find the part of the body with feedback, and save to row in Excel” 
-
-Less desirable option – unsure if VBA can be run directly to Excel in SharePoint space. Otherwise, this may need to be done offline then the Excel spreadsheet is updated/uploaded to SharePoint daily/as needed 
- 
-
-## Clean and organize data 
-
-CLEAN: Clean to ensure there’s no PII (names, phone, email, etc.), threats or vulgar language.
-
-ORANIZE: Each prototype will have a sheet for prototype-specific feedback. An additional sheet will contain feedback from all prototypes. 
-
-Feedback will be organized by: 
-
-Date 
-
-Language 
-
-Comment 
-
-Sentiment (scale or/and descriptor) 
-
-Key phrases/themes 
-
-If a comment is in a language other than English or French, omit any personal information, translate the comment in English and French using an unofficial tool (e.g. DeepL), add to the repository, and make a note stating the comment’s original language. 
-
-TERMS OF REFERENCE: TOR for data access (how are we collecting this data (unfiltered open text), what kind of data is it, who has access, how it being used, don’t share this with the public, etc.) 
-
-SHARING: Who should have permission to this data? 
-
-FREQUENCY: How often should this be updated? How often should this be shared? 
-
-Analyzing data 
-
-WHO: Product Owners, researchers + Ashley can provide key themes and make sense of qualitative data and web data 
-
-WHEN: As required (around launch, start with daily then figure out cadence) 
-
-NOTES: 
-
-When volume gets too big: use NLP / Azure text analysis to identify any PII, sentiment analysis, key themes, etc. 
-
-Fine with researchers also seeing PII; need to make sure this kind of detail is in the TOR 
-
-Need multiple versions (one master list) 
-
-2 CSVs sent to inbox per day? What kind of data is in this? 
-
- 
-
- 
 
 ## User Signup  
 
@@ -219,9 +159,10 @@ The first step is for a user to fill and submit a form with their email. If this
 
 ## Future Release 
 
-## Testability, Monitoring and Alerting
+* Automate data storage flow to data access 
 
-## Additional Impacts
+* Ensure data access is accessible and timely 
 
-## Open Questions
+* Confirm data stewards 
+
 
