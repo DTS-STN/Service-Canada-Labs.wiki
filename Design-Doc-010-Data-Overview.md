@@ -154,7 +154,7 @@ The first step is for a user to fill and submit a form with their email. If this
 ## MVP Data Mapping & Stewardship 
 
 
-![Data Map](https://user-images.githubusercontent.com/78002474/132369665-c53a147c-4a6f-44ed-b2da-53f925874bd5.png)
+![Slide1](https://user-images.githubusercontent.com/78002474/132704980-16378d66-b23f-4c49-99c1-512104b1abf0.jpg)
  
 
 ## Future Release 
