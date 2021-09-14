@@ -9,11 +9,11 @@ Reviewers: [Name of who reviewed this Design Doc and when]
 
 ## Overview  
 
-In order to receive feedback from [the prototypes listed on Service Canada Labs](https://alpha.service.canada.ca/projects), we will provide a feedback API (a POST route) for prototypes to send user feedback to. Our feedback endpoint will accept a text string (this should be user feedback typed into a textarea), a variable that identifies the submitting application, and the URL of the page the user was on when they submitted the feedback. Successful feedback submissions will use Notify to send an email to experience@servicecanada.gc.ca, which will be monitored by the Service Canada Labs team.
+In order to receive feedback from [the prototypes listed on Service Canada Labs](https://alpha.service.canada.ca/projects), we will provide a feedback API (a POST route) for prototypes to send user feedback to. Our feedback endpoint will accept a text string (this should be user feedback typed into a textarea), a variable that identifies the submitting application, and the URL of the page the user was on when they submitted the feedback. Successful feedback submissions will then go to Jira's API to create issues which can be securely sanitized of PII, managed and triaged. Jira is managed and monitored by the SCLabs team.
 
 ## Context
 
-Service Canada Labs provides a catalogue of new and in-development services for users to click through. We want to make sure there is an easy way for them to provide feedback. However, once they leave SC Labs, they are on a new application on a new domain. We need to provide teams a standardized approach for user feedback, including a mechanism to send feedback to an SC Labs inbox.
+Service Canada Labs provides a catalogue of new and in-development services for users to click through. We want to make sure there is an easy way for them to provide feedback. However, once they leave SC Labs, they are on a new application on a new domain. We need to provide teams a standardized approach for user feedback, including a mechanism to send feedback.
 
 ## Goals and Non-Goals 
 
