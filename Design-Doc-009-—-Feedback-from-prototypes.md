@@ -30,10 +30,6 @@ Service Canada Labs provides a catalogue of new and in-development services for 
 
 ## Existing Solution 
 
-The existing solution would be using the contact link on SC Labs about page and setting an email directly using an email client. This method wouldn’t allow us to automatically where feedback was coming from.
-
-## Proposed Solution 
-
 We will receive user feedback the same way that we receive “Report a Problem” submissions ([Design Doc for Report a Problem](https://github.com/DTS-STN/Alpha-Site/wiki/Design-Doc-002-Report-A-Problem)): a user-facing form will submit to an API route for data validation, and valid submissions will be emailed to a monitored ESDC email via GC Notify. The primary difference between user feedback and Report a Problem is that prototypes will be expected to send user feedback to SC Labs’ feedback API route.
 
 <a href="https://user-images.githubusercontent.com/2454380/129123953-53fced35-42f1-41c3-a05c-8ef3593454f6.png" target="_blank"><img width="1000" src="https://user-images.githubusercontent.com/2454380/129123953-53fced35-42f1-41c3-a05c-8ef3593454f6.png" alt="Diagram of submitting feedback on SC Labs" /></a>
@@ -99,6 +95,75 @@ The prototype team will not receive user feedback data.
 
 <a href="https://user-images.githubusercontent.com/2454380/129123622-3b7569b0-5591-4146-b44d-1417e737ce02.png" target="_blank"><img width="1000" src="https://user-images.githubusercontent.com/2454380/129123622-3b7569b0-5591-4146-b44d-1417e737ce02.png" alt="Diagram of submitting feedback from a prototype" /></a>
 
+## Proposed Solution 
+
+On the client side, our proposed solution would work similarly. Clients would use the same feedback component to provide feedback through an open text field. This feedback would then, instead of being sent to a GC inbox through the GCNotify email service, be sent to Jira as an "issue" using Jira's API for creating them. The benefits of this compared to email are numerous and permit us a robust out-of-the-box workflow for managing feedback.
+
+With understanding Jira's capabilities, we propose a workflow as follows:
+
+- Capture data from the web forms into manageable data records 
+
+- Make data available to a controlled group of Internal Users 
+
+- Triage data for Personally Identifiable Information, Unacceptable Content, Irrelevant Content, Spam or other data that is not useful for analysis and reporting 
+
+  * Redact / Delete PII 
+
+  * Quarantine or Delete Unacceptable Content, Spam 
+
+  * Delete or Forward Irrelevant Content to the right stakeholder 
+
+- Verify classification and re-classify as needed 
+
+  * Reported Problem is a Problem 
+
+  * Feedback is relevant to SC Labs 
+
+  * Feedback is mapped to the correct Project 
+
+- Assign records to DECD users for action 
+
+- Ability to move a record through a workflow 
+
+  * New 
+
+  * Reviewed 
+
+  * To-Do 
+
+  * Assigned 
+
+  * Done 
+
+  * Closed 
+
+- Report on data received 
+
+  * Feedback 
+
+    * All feedback 
+
+    * By Project 
+
+      * Number per day 
+
+      * Number per week 
+
+      * Number per month 
+
+      * Number per year 
+
+- Problems 
+
+  * All problems 
+
+    * Number per day 
+
+    * Number per week 
+
+    * Number per month 
+
+    * Number per year 
 
 ## Testability, Monitoring and Alerting 
 
