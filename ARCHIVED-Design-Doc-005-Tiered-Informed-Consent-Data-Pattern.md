@@ -8,6 +8,8 @@ status of design doc:
 
 ![draft status](https://img.shields.io/badge/Status-Draft-red)
 
+## DECIDED NOT TO DO
+
 Authors: Yael Berger
 
 Reviewers: [Name of who reviewed this Design Doc and when]
