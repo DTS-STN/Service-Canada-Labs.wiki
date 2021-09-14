@@ -1,9 +1,9 @@
 # Feedback from prototypes 
 
-status of design doc:
+Status of Design Doc:
 ![draft status](https://img.shields.io/badge/Status-Draft-red)
 
-Authors: Paul Craig
+Authors: Paul Craig, Jordan Willis
 
 Reviewers: [Name of who reviewed this Design Doc and when]
 
