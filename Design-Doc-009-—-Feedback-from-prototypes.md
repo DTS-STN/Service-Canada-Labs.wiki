@@ -3,7 +3,7 @@
 Status of Design Doc:
 ![draft status](https://img.shields.io/badge/Status-Draft-red)
 
-Authors: Paul Craig, Jordan Willis
+Authors: Paul Craig, Jordan Willis, Doug Logan
 
 Reviewers: [Name of who reviewed this Design Doc and when]
 
