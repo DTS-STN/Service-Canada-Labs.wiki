@@ -30,7 +30,7 @@ Service Canada Labs provides a catalogue of new and in-development services for 
 
 ## Existing Solution 
 
-We will receive user feedback the same way that we receive “Report a Problem” submissions ([Design Doc for Report a Problem](https://github.com/DTS-STN/Alpha-Site/wiki/Design-Doc-002-Report-A-Problem)): a user-facing form will submit to an API route for data validation, and valid submissions will be emailed to a monitored ESDC email via GC Notify. The primary difference between user feedback and Report a Problem is that prototypes will be expected to send user feedback to SC Labs’ feedback API route.
+We receive user feedback the same way that we receive “Report a Problem” submissions ([Design Doc for Report a Problem](https://github.com/DTS-STN/Alpha-Site/wiki/Design-Doc-002-Report-A-Problem)): a user-facing form submits to an API route for data validation, and valid submissions will be emailed to a monitored ESDC email via GC Notify. The primary difference between user feedback and Report a Problem is that prototypes will be expected to send user feedback to SC Labs’ feedback API route.
 
 <a href="https://user-images.githubusercontent.com/2454380/129123953-53fced35-42f1-41c3-a05c-8ef3593454f6.png" target="_blank"><img width="1000" src="https://user-images.githubusercontent.com/2454380/129123953-53fced35-42f1-41c3-a05c-8ef3593454f6.png" alt="Diagram of submitting feedback on SC Labs" /></a>
 
