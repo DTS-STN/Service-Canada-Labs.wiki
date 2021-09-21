@@ -9,7 +9,7 @@ Reviewers: [Name of who reviewed this Design Doc and when]
 
 ## Overview  
 
-In order to receive feedback from [the prototypes listed on Service Canada Labs](https://alpha.service.canada.ca/projects), we will provide a feedback API (a POST route) for prototypes to send user feedback to. Our feedback endpoint will accept a text string (this should be user feedback typed into a textarea), a variable that identifies the submitting application, and the URL of the page the user was on when they submitted the feedback. Successful feedback submissions will then go to Jira's API to create issues which can be securely sanitized of PII, managed and triaged. Jira is managed and monitored by the SCLabs team.
+In order to receive feedback from [the prototypes listed on Service Canada Labs](https://alpha.service.canada.ca/projects), we provide a feedback API (a POST route) for prototypes to send user feedback to. Our feedback endpoint accepts a text string (this should be user feedback typed into a textarea), a variable that identifies the submitting application, and the URL of the page the user was on when they submitted the feedback. Successful feedback submissions will then go to our feedback api endpoint, be validated for proper schema and if valid, is sent to GCNotify service to be packaged in an email and sent to the appropriate inbox for processing.
 
 ## Context
 
@@ -41,7 +41,7 @@ We receive user feedback the same way that we receive “Report a Problem” sub
 
 ### HTML form 
 
-On the react/client side of things a form would be set up with the `action` attribute set to the path of the API route, so that when the submit button is clicked the browser sends a POST request to our API with the form data.
+On the react/client side of things a form would be set up with the `action` attribute set to the path of the API route, so that when the submit button is clicked the browser sends a POST request to our API with the form data. This form data is sent along with the project name and the url of the currently active page.
 
 ```html
 <!-- code is for illustrative purposes only -->
