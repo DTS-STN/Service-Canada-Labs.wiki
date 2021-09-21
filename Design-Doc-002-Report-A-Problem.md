@@ -58,10 +58,6 @@ Milestone 2 - [ goal ] [date]
 
 ## Existing Solution 
 
-We do not have an existing solution currently.
-
-## Proposed Solution 
-
 The canada ca design system specifies that this must be included on every page however it does not specifically mention exactly how feedback is collected
 
 >Sending the form: Make sure to replace the "#" placeholder in the form action line with whatever your institution uses to collect the data from the form. Consider sending the form to a generic email inbox if you don't have a server set up to handle this type of form.
@@ -117,6 +113,7 @@ on submission, the form would show a thank you message in the language of the us
 
 ![thank you message after report a problem form submission ](./images/design-doc-002/form-submission.png)
 
+## Proposed Solution 
 
 ## Testability, Monitoring and Alerting 
 
