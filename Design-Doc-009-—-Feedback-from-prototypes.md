@@ -11,6 +11,8 @@ Reviewers: [Name of who reviewed this Design Doc and when]
 
 In order to receive feedback from [the prototypes listed on Service Canada Labs](https://alpha.service.canada.ca/projects), we will provide a feedback API (a POST route) for prototypes to send user feedback to. Our feedback endpoint will accept a text string (this should be user feedback typed into a textarea), a variable that identifies the submitting application, and the URL of the page the user was on when they submitted the feedback. Successful feedback submissions are then sent to CDS Notify service to be packaged in an email and sent to our secure Government of Canada inbox for sanitization and management.
 
+The feedback component itself asks one thing: "How can we do better?" and provides the user with a 2,000 character limit textfield. Users are told they will not receive a reply, that their feedback is anonymous and confidential and that they should not include personal, medical or financial information.
+
 ## Context
 
 Service Canada Labs provides a catalogue of new and in-development services for users to click through. We want to make sure there is an easy way for them to provide feedback. However, once they leave SC Labs, they are on a new application on a new domain. We need to provide teams a standardized approach for user feedback, including a mechanism to send feedback.
