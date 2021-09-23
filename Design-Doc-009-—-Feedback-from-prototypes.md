@@ -101,7 +101,7 @@ To prevent just anyone from spamming the feedback endpoint, we implement the [sa
 
 ## Proposed Solutions
 
-A number of possible enhancements have been identified to help ease the workload on those who need to monitor the inbox where the feedback is sent. The current implementation has the possibility of overwhelming employees if feedback is submitted frequently as they need to handle each email as they come in. Below are a couple of solutions that are being considered. Both implementations would not change how the client side will behave, other than maybe adding a new field to submit to the feedback endpoint, but even that is unlikely.
+A number of possible enhancements have been identified to help ease the workload on those who need to monitor the inbox where the feedback is sent. The current implementation has the possibility of overwhelming employees if feedback is submitted frequently as they need to handle each email as they come in.
 
 ### Qualtrics
 
