@@ -97,11 +97,11 @@ If a comment is in a language other than English or French, omit any personal in
 
 To accomplish our MVP goals we require a mechanism for users to voluntarily provide their information to register as a potential participants for facilitated sessions. Researchers will have access to be able to view these submissions to be able to filter to their needs. 
 
-We plan on implementing this using [Azure's CosmosDB](https://azure.microsoft.com/en-ca/services/cosmos-db) NoSQL database (basically an MS-branded managed MongoDB database), and build the form itself using a [Next.JS web app](https://nextjs.org/).  
+We implemented this using [Azure's CosmosDB](https://azure.microsoft.com/en-ca/services/cosmos-db) NoSQL database (basically an MS-branded managed MongoDB database), and built the form itself using a [Next.JS web app](https://nextjs.org/).  
 
 The signup form is hosted [here](https://alpha.service.canada.ca/signup). 
 
-We will be using GC Notify to send the user a confirmation email after they sign up. To view the data, we plan on deploying a script that will run once a day to generate a CSV file and push to an Azure Storage Account, access-controlled by the corporate Active Directory and resource group Identity and Access Management (IAM) rules. The CSV will contain only the records of users who have confirmed their email by clicking a unique link in their confirmation email.  
+We are using GC Notify to send the user a confirmation email after they sign up. To view the data, we have deployed a script that will run once a day to generate a CSV file and send it to our secure GOC inbox, access-controlled by the corporate Active Directory and resource group Identity and Access Management (IAM) rules. The CSV will contain only the records of users who have confirmed their email by clicking a unique link in their confirmation email.  
 
 Users can delete their data by filling out a form with their email and clicking a unique link in a deletion confirmation email sent using GC Notify. 
 
@@ -129,7 +129,7 @@ While it's definitely possible to use a traditional SQL DB here, a NoSQL databas
 
  
 
-So now comes the question of how a researcher is supposed to access user records. We need a secure way to do it such that only those that have authority to access the data are able to do so. To solve this we will use our Azure cloud's integration with Active Directory as well as IAM rules on our resource group to only allow researchers read only access to a CSV extract generated once 24 hours via a serverless azure function. 
+So now comes the question of how a researcher is supposed to access user records. We need a secure way to do it such that only those that have authority to access the data are able to do so. To solve this we will use a secured Government of Canada email inbox to receive the CSV of user profile data. 
 
  
 
