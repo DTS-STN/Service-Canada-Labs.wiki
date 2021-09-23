@@ -4,7 +4,7 @@ status of design doc:
 
 ![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow)
 
-Authors: Maciej Czop
+Authors: Maciej Czop, Jordan Willis, Yael Berger, Kyle Meelker
 
 Reviewers: Yael Berger, September 3, 2021
 
