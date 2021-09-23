@@ -105,77 +105,9 @@ A number of possible enhancements have been identified to help ease the workload
 
 ### Qualtrics
 
-EA has approved Qualtrics and so this is likely the direction SC Labs will be heading, however we are still unsure how this application is supposed to work and how it will integrate with SC Labs. There will be more info to come as we learn more about it. In the meantime, we will continue with the current implementation.
+Enterprise Architecture has reviewed and approved [Qualtrics Experience Management](https://www.qualtrics.com/) for use by the department. Qualtrics brings along a suite of tools for receiving and managing feedback. The specific tool we will likely use is [Embedded Feedback](https://www.qualtrics.com/support/website-app-feedback/creatives-tab/creative-types/embedded-feedback/#ViewingAnalyzing).
 
-### Jira
-
-On the client side, our proposed solution would work similarly. Clients would use the same feedback component to provide feedback through an open text field. This feedback would then, instead of being sent to a GC inbox through the GCNotify email service, be sent to Jira as an "issue" using Jira's API for creating them. The benefits of this compared to email are numerous and permit us a robust out-of-the-box workflow for managing feedback.
-
-With understanding Jira's capabilities, we propose a workflow as follows:
-
-- Capture data from the web forms into manageable data records
-
-- Make data available to a controlled group of Internal Users
-
-- Triage data for Personally Identifiable Information, Unacceptable Content, Irrelevant Content, Spam or other data that is not useful for analysis and reporting
-
-  * Redact / Delete PII
-
-  * Quarantine or Delete Unacceptable Content, Spam
-
-  * Delete or Forward Irrelevant Content to the right stakeholder
-
-- Verify classification and re-classify as needed
-
-  * Reported Problem is a Problem
-
-  * Feedback is relevant to SC Labs
-
-  * Feedback is mapped to the correct Project
-
-- Assign records to DECD users for action
-
-- Ability to move a record through a workflow
-
-  * New
-
-  * Reviewed
-
-  * To-Do
-
-  * Assigned
-
-  * Done
-
-  * Closed
-
-- Report on data received
-
-  * Feedback
-
-    * All feedback
-
-    * By Project
-
-      * Number per day
-
-      * Number per week
-
-      * Number per month
-
-      * Number per year
-
-- Problems
-
-  * All problems
-
-    * Number per day
-
-    * Number per week
-
-    * Number per month
-
-    * Number per year
+This tool allows us to add a feedback component to our page that can solicit feedback through triggers such as behaviour, location on page, interactions and so on. Feedback received through this component will then be brought into the secure Qualtrics workspace where it can be sanitized, analysed, and actioned.
 
 
 ## Testability, Monitoring and Alerting
