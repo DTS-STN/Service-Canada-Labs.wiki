@@ -49,7 +49,7 @@ One simple solution would be duplicating the same file for multiple languages. I
 
 Fortunately, Next.js has a method named `rewrites` which can be used to solve our problem instead of duplicating all the files under the page directory. 
 
-# What is rewrites?
+### What is rewrites?
 
 
 ## Testability, Monitoring and Alerting 
