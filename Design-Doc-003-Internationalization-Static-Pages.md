@@ -66,7 +66,7 @@ module.exports = {
   },
 }
 ```
-The method `rewrite` is an async function that returns an array that holds the `source` and `destination` properties. `source` holds a string as the incomming path, in this case, the French path. `destination' holds a string as the path we want to route to, which is the English path in our case.
+The method `rewrites` is an async function that returns an array that holds the `source` and `destination` properties. `source` holds a string as the incomming path, in this case, the French path. `destination' holds a string as the path we want to route to, which is the English path in our case.
 
 `rewrites` handles the locale automatically, if you want to turn off the locale check, you can add the `locale` property to the array and set it to false. 
 
@@ -104,7 +104,7 @@ For the Alpha Site, the link for language toggle would be like this:
   locale={props.locale}
 >
   <a>
-    {props.locale === "en" : "English" ? "Français"}
+    {props.locale === "en" : "Français" ? "English"}
   </a>
 </Link>
 ```
