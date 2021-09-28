@@ -83,7 +83,7 @@ module.exports = {
   },
 }
 ```
-Now if you navigate to /accueil, you will be able to access the home page content. 
+Now if you navigate to `/accueil`, you will be able to access the home page content. 
 
 ### Use rewrites with Next.js Link component
 
@@ -110,6 +110,8 @@ For the Alpha Site, the link for language toggle would be like this:
 ```
 
 Instead of hard code the path to the `href` attribute, we can add the sub-path string in the JSON files in the `locale` folder, and get the string with the `t` function from `useTranslation`. 
+
+To learn more about `rewrites`, you can take a look at the Next.js documentation [here](https://nextjs.org/docs/api-reference/next.config.js/rewrites).
 
 ## Testability, Monitoring and Alerting 
 
