@@ -40,6 +40,18 @@ The proposed solution here only pertains to implementing i18n for the index.js, 
 
 Because the index page is not dynamically generated based on data we will be getting from Strapi, we can use [next-i18next](https://github.com/isaachinman/next-i18next) to load the translations locally. In this case, the proposal is to use local files for the time being until we have an API to get that content remotely. As can be seen in the documentation for [next-i18next](https://github.com/isaachinman/next-i18next); when the pages are generated, `getStaticProps` goes through the locales declared in `next.config`, imports the appropriate JS/JSON for the locale and the page is built using the locale-specific values from that JS/JSON.
 
+##Sub-path translation
+
+Next.js offers built-in support to handle internationalized routing since version 10.0. As previously indicated, we use the next-i18next package to handle the translation of page contents. The language of the page is indicated by the locale prefix in the URL. For example, the English content for home page is `/home`, and the French content for home page is `/fr/home`. `/en` is not shown in the URL because English was configured as default language. However, when you go to the [canada.ca](https://www.canada.ca/en.html) site, and switch the language to French, the sub-path after the locale prefix gets translated to French. We would like to implement this feature to the Alpha site as well.
+
+Next.js has a file-based routing system, which treats every file under the page directory as a route. Because of this, we cannot programmatically modify the name of the routes since the routes will be configured automatically as the name of the files by Next.js.
+One simple solution would be duplicating the same file for multiple languages. In this case, we need to make a copy of the file with the French name for every page that lives in the Alpha site.  However, this is not the best approach, the page directory will become messy with many files named in different languages. 
+
+Fortunately, Next.js has a method named `rewrites` which can be used to solve our problem instead of duplicating all the files under the page directory. 
+
+#What is rewrites?
+
+
 ## Testability, Monitoring and Alerting 
 
 e2e tests that ensure that when changing locales, navigation to locale sub-routes is reflected in the URL as well as page content.
