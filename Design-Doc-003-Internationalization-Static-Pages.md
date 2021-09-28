@@ -88,6 +88,8 @@ Now if you navigate to /accueil, you will be able to access the home page conten
 
 ### Use rewrites with Next.js Link component
 
+In real life, we want to use language toggle to swith the language of the page. Once we configure the routes with `rewrites` in `next.congig`, we can now access the new French path using the Next.js `Link` the component. 
+
 ## Testability, Monitoring and Alerting 
 
 e2e tests that ensure that when changing locales, navigation to locale sub-routes is reflected in the URL as well as page content.
