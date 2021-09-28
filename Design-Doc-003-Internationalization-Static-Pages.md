@@ -53,6 +53,41 @@ Fortunately, Next.js has a method named `rewrites` which can be used to solve ou
 
 [Next.js rewrites](https://nextjs.org/docs/api-reference/next.config.js/rewrites) allows you to rewrite an incoming path to a specific page. In this case, we can use `rewrites` to configure the French path in `next.config` without the need to duplicate the page files, Next will handle the locale automatically. 
 
+To use `rewrites` in `next.config`:
+
+```
+module.exports = {
+  async rewrites() {
+    return [
+      {
+        source: '/accueil', // homepage in French as the incomming request path
+        destination: '/home', // the original home path that we want to route to
+      },
+    ]
+  },
+}
+```
+The method `rewrite` is an async function that returns an array that holds the `source` and `destination` properties. `source` holds a string as the incomming path, in this case, the French path. `destination' holds a string as the path we want to route to, which is the English path in our case.
+
+`rewrites` handles the locale automatically, if you want to turn off the locale check, you can add the `locale` property to the array and set it to false. 
+
+```
+module.exports = {
+  async rewrites() {
+    return [
+      {
+        source: '/fr/accueil', // homepage in French as the incomming request path
+        destination: '/fr/home', // the original home path that we want to route to
+        locale: false,
+      },
+    ]
+  },
+}
+```
+Now if you navigate to /accueil, you will be able to access the home page content. 
+
+### Use rewrites with Next.js Link component
+
 ## Testability, Monitoring and Alerting 
 
 e2e tests that ensure that when changing locales, navigation to locale sub-routes is reflected in the URL as well as page content.
