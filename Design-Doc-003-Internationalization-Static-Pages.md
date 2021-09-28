@@ -111,7 +111,7 @@ For the Alpha Site, the link for language toggle would be like this:
 
 Instead of hard code the path to the `href` attribute, we can add the sub-path string in the JSON files in the `locale` folder, and get the string with the `t` function from `useTranslation`. 
 
-To learn more about `rewrites`, you can take a look at the Next.js documentation [here](https://nextjs.org/docs/api-reference/next.config.js/rewrites).
+You now have a translated URL when switching language for page contents. To learn more about `rewrites`, you can take a look at the Next.js documentation [here](https://nextjs.org/docs/api-reference/next.config.js/rewrites).
 
 ## Testability, Monitoring and Alerting 
 
