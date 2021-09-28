@@ -51,6 +51,7 @@ Fortunately, Next.js has a method named `rewrites` which can be used to solve ou
 
 ### What is rewrites?
 
+[Next.js rewrites](https://nextjs.org/docs/api-reference/next.config.js/rewrites) allows you to rewrite an incoming path to a specific page. In this case, we can use `rewrites` to configure the French path in `next.config` without the need to duplicate the page files, Next will handle the locale automatically. 
 
 ## Testability, Monitoring and Alerting 
 
