@@ -89,15 +89,27 @@ Now if you navigate to /accueil, you will be able to access the home page conten
 
 In real life, we want to toggle language of the page through a link or button. Once we configure the routes with `rewrites` in `next.config`, we can now access the French path with the Next.js `Link` the component. 
 
-For example: 
+A simple link example: 
 
 ```
 <Link href="/accueil">
   <a>Français</a>
 </Link>
 ```
+For the Alpha Site, the link for language toggle would be like this:
 
+```
+<Link 
+  href={t("homePagePath")}
+  locale={props.locale}
+>
+  <a>
+    {props.locale === "en" : "English" ? "Français"}
+  </a>
+</Link>
+```
 
+Instead of hard code the path to the `href` attribute, we can add the sub-path string in the JSON files in the `locale` folder, and get the string with the `t` function from `useTranslation`. 
 
 ## Testability, Monitoring and Alerting 
 
