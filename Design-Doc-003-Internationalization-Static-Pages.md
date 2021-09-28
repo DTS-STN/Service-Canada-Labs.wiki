@@ -42,10 +42,9 @@ Because the index page is not dynamically generated based on data we will be get
 
 ## Sub-path translation
 
-Next.js offers built-in support to handle internationalized routing since version 10.0. As previously indicated, we use the next-i18next package to handle the translation of page contents. The language of the page is indicated by the locale prefix in the URL. For example, the English content for home page is `/home`, and the French content for home page is `/fr/home`. `/en` is not shown in the URL because English was configured as default language. However, when you go to the [canada.ca](https://www.canada.ca/en.html) site, and switch the language to French, the sub-path after the locale prefix gets translated to French. We would like to implement this feature to the Alpha site as well.
+Next.js offers built-in support to handle internationalized routing since version 10.0. As previously mentioned, we use the `next-i18next` package to handle the translation of page contents. The language of the page is indicated by the locale prefix in the URL. For example, the English content for home page is `/home`, and the French content for home page is `/fr/home`. `/en` is not shown in the URL because English was configured as default language. However, when you go to the [canada.ca](https://www.canada.ca/en.html) site, and switch the language to French, the sub-path after the locale prefix gets translated to French. We would like to implement this feature to the Alpha Site as well.
 
-Next.js has a file-based routing system, which treats every file under the page directory as a route. Because of this, we cannot programmatically modify the name of the routes since the routes will be configured automatically as the name of the files by Next.js.
-One simple solution would be duplicating the same file for multiple languages. In this case, we need to make a copy of the file with the French name for every page that lives in the Alpha site.  However, this is not the best approach, the page directory will become messy with many files named in different languages. 
+Next.js has a file-based routing system, which treats every file under the page directory as a route. Because of this, we cannot programmatically modify the name of the routes since the routes will be configured automatically by Next.js. One simple solution would be duplicating the same file for multiple languages. In this case, we need to make a copy of the file with the French name for every page that lives in the Alpha Site.  However, this is not the best approach, the page directory will become messy with many files named in different languages. 
 
 Fortunately, Next.js has a method named `rewrites` which can be used to solve our problem instead of duplicating all the files under the page directory. 
 
@@ -88,7 +87,17 @@ Now if you navigate to /accueil, you will be able to access the home page conten
 
 ### Use rewrites with Next.js Link component
 
-In real life, we want to use language toggle to swith the language of the page. Once we configure the routes with `rewrites` in `next.congig`, we can now access the new French path using the Next.js `Link` the component. 
+In real life, we want to toggle language of the page through a link or button. Once we configure the routes with `rewrites` in `next.config`, we can now access the French path with the Next.js `Link` the component. 
+
+For example: 
+
+```
+<Link href="/accueil">
+  <a>Français</a>
+</Link>
+```
+
+
 
 ## Testability, Monitoring and Alerting 
 
