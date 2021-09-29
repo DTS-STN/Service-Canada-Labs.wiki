@@ -4,7 +4,7 @@ status of design doc:
 
 ![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow)
 
-Authors: Jordan Willis, Omar Nasr
+Authors: Jordan Willis, Xuan Xhang, Omar Nasr
 
 Reviewers: Paul Craig, Ephraim Assi, Kevin Ngheim, Benoit Cloutier
 
