@@ -12,7 +12,7 @@ Authors: Omar Nasr, Paul Craig
 Reviewers: 
 
 - Yael Berger [May 11, 2021]
-- Paul Craig [May 13, 2021], [July 20, 2011]
+- Paul Craig [May 13, 2021], [July 20, 2021]
 
 ## Overview  
 
@@ -142,15 +142,6 @@ Azure alerting and logging has all been set up in the cloud. This solution lever
 
 1) How will PII be handled ? Is a disclaimer enough ? What if we find PII in our data, do we have protocols to dispense ? 
 
-
-## Additional Impacts
-
-* PII may be accidentally provided since there is no mechanism that can be implemented to filter this out?
-
-
-## Open Questions 
-
-1) How will PII be handled ? Is a disclaimer enough ? What if we find PII in our data, do we have protocols to dispense ? 
 
 
 
