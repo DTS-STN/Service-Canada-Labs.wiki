@@ -1,3 +1,7 @@
+## [Age bands for sign up form] [September 24, 2021]
+
+* Changed year of birth field on signup form to a dropdown of year ranges 
+
 ## [Search bar] [June 23, 2021] 
 
 * The team determined that until we have more content on the Alpha Site we will not implement a search bar for first release and will rely on site navigation and breadcrumbs to guide users to the appropriate pages. Digital Transformation Office provided guidance.
