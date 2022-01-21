@@ -85,7 +85,7 @@ We are using [Snyk](https://snyk.io/) and [LGTM](https://lgtm.com/) which are ou
 
 These are a couple of tools that we would like to use, but don't have integration with ADO, helping us decide to keep our code in GitHub rather than move it over to ADO.
 
-### Aure DevOps
+### Azure DevOps
 
 As stated earlier, ADO has many features, but the one we are going to be actively using is Azure Pipelines.
 
