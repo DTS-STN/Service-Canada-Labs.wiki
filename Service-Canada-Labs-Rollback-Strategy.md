@@ -26,7 +26,7 @@ You can read about our [release process here](https://github.com/DTS-STN/Alpha-S
 
 These are the scenarios we consider and how we address them:
 
-Breaking bug/issue found & last release **works**:
+### Breaking bug/issue found on current release & last release **works**:
 
 *Ensure that no new releases have been made in the production pipeline using the bugged release as a base.
 
@@ -49,3 +49,13 @@ Breaking bug/issue found & last release **works**:
 5. Swapping will take up to 5 minutes (usually much less) and once complete will immediately serve the previous release to users and clients.
 
 6. Assuming the previous release was a working release, developers can then take the time to fix the issues found in the latest release codebase and deploy a new version or -fix version. Once this fixed version is put through the production pipeline, it will replace the bugged release now residing in the "Source" and can be swapped into full production when ready.
+
+### Breaking bug/issue found on current release & last release **does not work**:
+
+1. Developers go to the production pipeline in AzureDevOps and find a working build/release of the application
+
+2. Developers run that build and it is built and sent to the production-staging slot ("Source") in production.
+
+3. Once available in the production-staging slot, follow the process above to swap the old, working build into full production.
+
+4. Developers fix the bugs/issues found on the most recent release and then create a new release in Github to be sent to production.
