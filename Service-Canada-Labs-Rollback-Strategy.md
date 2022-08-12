@@ -1,3 +1,7 @@
+# Service Canada Labs Rollback Strategy
+
+Authors: Jordan Willis
+
 ## Introduction
 
 On the Service Canada Labs team, we follow a philosophy that all code being merged to main should be closely reviewed and quality assured with the thought in mind that it be "releasable", that is, the code is considered production-ready. Service Canada Labs has a robust workflow for unit testing, a11y testing, integration testing, and code review that occurs before any code is merged into the main branch.
