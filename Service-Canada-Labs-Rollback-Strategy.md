@@ -52,9 +52,15 @@ These are the scenarios we consider and how we address them:
 
 ### Breaking bug/issue found on current release & last release **does not work**:
 
-1. Developers go to the production pipeline in AzureDevOps and find a working build/release of the application
+1. Developers go to the production pipeline `DTS-STN.PROD-Alpha-Site` in AzureDevOps and find a working build/release of the application under "Runs"
+
+<img width="741" alt="prevbuilds" src="https://user-images.githubusercontent.com/31868510/184422562-84064514-8111-4ba3-acfe-5b22ba8897e4.PNG">
 
 2. Developers run that build and it is built and sent to the production-staging slot ("Source") in production.
+
+<img width="718" alt="runnew" src="https://user-images.githubusercontent.com/31868510/184422962-1a279461-dd2b-45d9-9b20-e8ce92543ea4.PNG">.
+
+<img width="377" alt="runpipeline" src="https://user-images.githubusercontent.com/31868510/184422982-b13b0d73-12fa-4245-ac6f-2bb57861e334.PNG">
 
 3. Once available in the production-staging slot, follow the process above to swap the old, working build into full production.
 
