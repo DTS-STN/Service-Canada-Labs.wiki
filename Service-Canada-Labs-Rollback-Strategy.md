@@ -11,7 +11,6 @@ So how do we deal with this? By having a rollback strategy.
 A rollback strategy is the documented methodology of how a team:
 
 * Reverts a **build** with problems in production to an older, "working" build
-* Reverts the **codebase** to a previous, "working" state
 
 ## SCLabs Context
 
