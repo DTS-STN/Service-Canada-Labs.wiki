@@ -1,12 +1,7 @@
 # [ 005 Tiered Informed Consent Data Pattern ]
 
 status of design doc:
-![draft status](https://img.shields.io/badge/Status-Draft-red)
-![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow)
-![finalized status](https://img.shields.io/badge/Status-Finalized-green)
 ![archived](https://img.shields.io/badge/Status-Archived-lightgrey)
-
-![draft status](https://img.shields.io/badge/Status-Draft-red)
 
 ## DECIDED NOT TO DO
 
