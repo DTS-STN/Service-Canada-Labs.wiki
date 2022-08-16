@@ -22,7 +22,7 @@ The Alpha Site is a product being built by the Digital Experience and Client Dat
 | 002          | Report a Problem                               | ![finalized status](https://img.shields.io/badge/Status-Finalized-green)      |
 | 003          | Internationalization Static Pages              | ![finalized status](https://img.shields.io/badge/Status-Finalized-green)      |
 | 004          | Screener Intake Process                        | ![finalized status](https://img.shields.io/badge/Status-Finalized-green)      |
-| 005          | Tiered Informed Consent DataPattern             | ![draft status](https://img.shields.io/badge/Status-Draft-red)               |
+| 005          | Tiered Informed Consent DataPattern             | ![archived status](https://img.shields.io/badge/Status-Archived-lightgrey)               |
 | 006          | Azure DevOps and GitHub                        | ![draft status](https://img.shields.io/badge/Status-Draft-red)                |
 | 007          | Preventing Personally Identifiable Information | ![draft status](https://img.shields.io/badge/Status-Draft-red)                |
 | 008          | Unsubscribe                                    | ![draft status](https://img.shields.io/badge/Status-Draft-red)                |
