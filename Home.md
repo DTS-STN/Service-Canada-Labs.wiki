@@ -1,6 +1,6 @@
 # Welcome to the Alpha-Site Wiki!
 
-We are using this space to work in the open and to document work and record of decisions by the development team. While this repository specifically hosts the code for the front end, it will not be the only repository hosting code for this product. Please see table below for list of active repositories for this product. If you have any questions, please email jordan.willis@hrsdc-rhdcc.gc.ca or paul.craig@hrsdc-rhdcc.gc.ca .
+We are using this space to work in the open and to document work and record of decisions by the development team. While this repository specifically hosts the code for the front end, it will not be the only repository hosting code for this product. Please see table below for list of active repositories for this product. If you have any questions, please email [Jordan Willis](mailto:jordan.willis@hrsdc-rhdcc.gc.ca), [Kris Charbonneau](mailto:kristopher.charbonneau@hrsdc-rhdcc.gc.ca), [Zain Syed](mailto:zain.syed@hrsdc-rhdcc.gc.ca), or [Shawn Zhang](mailto:xuan.zhang@hrsdc-rhdcc.gc.ca).
 
 ## What is the Alpha Site ?
 
@@ -20,9 +20,9 @@ The Alpha Site is a product being built by the Digital Experience and Client Dat
 | ------------ | ---------------------------------------------- | ----------------------------------------------------------------------------- |
 | 001          | Landing Page and Content Management System     | ![finalized status](https://img.shields.io/badge/Status-Finalized-green)      |
 | 002          | Report a Problem                               | ![finalized status](https://img.shields.io/badge/Status-Finalized-green)      |
-| 003          | Internationalization Static Pages              | ![review status](https://img.shields.io/badge/Status-Being%20Reviewed-yellow) |
+| 003          | Internationalization Static Pages              | ![finalized status](https://img.shields.io/badge/Status-Finalized-green)      |
 | 004          | Screener Intake Process                        | ![finalized status](https://img.shields.io/badge/Status-Finalized-green)      |
-| 005          | Tierd Informed Consent DataPattern             | ![draft status](https://img.shields.io/badge/Status-Draft-red)                |
+| 005          | Tiered Informed Consent DataPattern             | ![draft status](https://img.shields.io/badge/Status-Draft-red)               |
 | 006          | Azure DevOps and GitHub                        | ![draft status](https://img.shields.io/badge/Status-Draft-red)                |
 | 007          | Preventing Personally Identifiable Information | ![draft status](https://img.shields.io/badge/Status-Draft-red)                |
 | 008          | Unsubscribe                                    | ![draft status](https://img.shields.io/badge/Status-Draft-red)                |
@@ -32,4 +32,4 @@ The Alpha Site is a product being built by the Digital Experience and Client Dat
 | Repository Name | Repository Link 🔗                        | Repository Description        |
 | --------------- | ----------------------------------------- | ----------------------------- |
 | Alpha-Site      | https://github.com/DTS-STN/Alpha-Site     | Next JS front end application |
-| Alpha-Site-CMS  | https://github.com/DTS-STN/Alpha-Site-CMS | Strapi CMS application        |
+| Alpha-Site-CMS  | https://github.com/DTS-STN/Alpha-Site-CMS | Strapi CMS application (Archived, AEM now used instead) |
