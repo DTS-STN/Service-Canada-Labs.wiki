@@ -1,7 +1,9 @@
 # Feedback from prototypes
 
+THIS DESIGN DOCUMENT HAS BEEN ARCHIVED AS WE ARE PURSUING A DIFFERENT OPTION FOR FEEDBACK PURPOSES
+
 Status of Design Doc:
-![draft status](https://img.shields.io/badge/Status-Draft-red)
+![archived](https://img.shields.io/badge/Status-Archived-lightgrey)
 
 Authors: Paul Craig, Jordan Willis, Doug Logan
 
