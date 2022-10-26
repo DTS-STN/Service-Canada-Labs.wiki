@@ -64,7 +64,7 @@ Access to Adobe Workspace, the tool used to access web analytics data for SC Lab
 
  
 
-## Anonymous Feedback  
+## Anonymous Feedback (DEPRECATED)
 
 To accomplish our MVP goals we require a mechanism to gather anonymous user feedback for prototypes.  
 
