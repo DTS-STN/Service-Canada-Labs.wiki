@@ -103,7 +103,7 @@ We want to make it as quick and seamless as possible to not only onboard new cli
 ### Non-Goals 
 
 * This solution does not describe what the best release process for new content is, that is, whether it should be fully automated (ISR in production) or whether it should be gated and developers involved at some minimal level (running a new build)
-* This solution does not address that there is currently no staging/development environment to test out new content releases
+* This solution does not address that there is currently no AEM staging/development environment to test out new content releases
 
 
 ## Milestones 
@@ -133,7 +133,7 @@ Scenario 1 becomes as such:
 
 3. If ISR is not active, developers are notified of new content and very simply run a new build of the site in the remote development environment **or** production, which fetches the new data and builds the site with it
 
-Likewise in both sub-scenarios of Scenario 2, developer intervention is reduced to a minimum as in the above scenario. As long as new, additional, or modified content fits within the scope of the templates, the majority of developer-side steps can be removed. In that circumstance, developers can focus work on iterations and additions to the templates and new components for these templatres as the needs of client project teams becomes clearer. 
+Likewise in both sub-scenarios of Scenario 2, developer intervention is reduced to a minimum as in the above scenario. As long as new, additional, or modified content fits within the scope of the templates, the majority of developer-side steps can be removed. In that circumstance, developers can focus work on iterations and additions to the templates and new components for these templates as the needs of client project teams becomes clearer. 
 
 ![image](https://github.com/DTS-STN/Service-Canada-Labs/assets/31868510/beba6c24-a2a4-4146-9a5f-1580ee991728)
 
