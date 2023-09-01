@@ -90,7 +90,7 @@ In this scenario the process is as follows:
 
 So what is the problem we are solving and what is our goal?
 
-We want to make it as quick and seamless as possible to not only onboard new client projects to the site, but to make it as easy as possible for client project teams to manage and release their own content on the site. To accomplish this goal we need to remove as much of the development process as possible. The way we can do this is with templates and leveraging NextJS dynamic routes.
+We want to make it as quick and seamless as possible to not only onboard new client projects to the site, but to make it as easy as possible for client project teams to manage and release their own content on the site. To accomplish this goal we need to remove as much of the development process as possible. The way we can do this is with templates and leveraging NextJS [dynamic routes](https://nextjs.org/docs/pages/building-your-application/routing/dynamic-routes).
 
 
 ## Goals and Non-Goals 
@@ -123,13 +123,13 @@ See the Context section above
 
 The proposed solution to this is to use templates. What are templates? Templates are prescribed designs for our pages visual look and their content which give us a way to predict the page data and page structure we will receive at build-time and thus enable us to programatically render the pages based on that data received. So how will this change our processes and empower client projects to manage their own content? We can take a look at the effect it will have on the scenarios described in the Context section.
 
-*Note that the actual production release process for new or modified text content in the context of this solution is still to be discussed
+*Note that the actual production release process for new or modified content in the context of this solution is still to be discussed
 
 Scenario 1 becomes as such:
 
 1. Content is finalized in AEM
 
-2. If ISR is active, the page is generated automatically from the data (within a timeframe we declare) and is released to production without developer intervention
+2. If ISR is active, the new page is generated automatically from the data (within a timeframe we declare) and is released to production without developer intervention
 
 3. If ISR is not active, developers are notified of new content and very simply run a new build of the site in the remote development environment **or** production, which fetches the new data and builds the site with it
 
