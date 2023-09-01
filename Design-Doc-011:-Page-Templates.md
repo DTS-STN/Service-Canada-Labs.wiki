@@ -133,7 +133,7 @@ Scenario 1 becomes as such:
 
 3. If ISR is not active, developers are notified of new content and very simply run a new build of the site in the remote development environment **or** production, which fetches the new data and builds the site with it
 
-Likewise in both sub-scenarios of Scenario 2, developer intervention is reduced to a minimum as in the above scenario. As long as new, additional, or modified content fits within the scope of the templates, the majority of developer-side steps can be removed. In that circumstance, developers can focus work on iterations and additions to the templates and new components for these templates as the needs of client project teams becomes clearer. 
+Likewise in both sub-scenarios of Scenario 2, developer intervention is reduced to a minimum as in the above scenario. As long as new, additional, or modified content fits within the scope of the templates, the majority of development steps can be removed. In that circumstance, developers can focus work on iterations and additions to the templates and new components for these templates as the needs of client project teams becomes clearer. 
 
 ![image](https://github.com/DTS-STN/Service-Canada-Labs/assets/31868510/beba6c24-a2a4-4146-9a5f-1580ee991728)
 
