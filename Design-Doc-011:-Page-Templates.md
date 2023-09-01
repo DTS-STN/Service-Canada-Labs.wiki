@@ -121,7 +121,7 @@ See the Context section above
 
 ## Proposed Solution 
 
-The proposed solution to this is to use templates. What are templates? Templates are prescribed designs for our page's visual look and their content which give us a way to predict the page data and thus the page structure at build-time and thus enable us to programatically render the pages based on that data received. So how will this change our processes and empower client projects to manage their own content? We can take a look at the effect it will have on the scenarios described in the Context section.
+The proposed solution to this is to use templates. What are templates? Templates are prescribed designs for our page's visual look and their content which give us a way to predict the page data and consequentially the page structure at build-time and thus enable us to programatically render the pages based on that data received. So how will this change our processes and empower client projects to manage their own content? We can take a look at the effect it will have on the scenarios described in the Context section.
 
 *Note that the actual production release process for new or modified content in the context of this solution is still to be discussed
 
