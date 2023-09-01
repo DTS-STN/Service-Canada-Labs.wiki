@@ -38,7 +38,7 @@ Current state of the process for both project pages and article pages is as foll
 
 9. Once approved, the new page is ready for production and a new release is made and the code is released to production
 
-### Scenario 2: Client already has a project/product page and/or article page(s) on SCLabs and would like to modify content
+### Scenario 2: Client already has a project/product page and/or article page(s) on SCLabs and would like to modify or add content
 
 In this scenario, there is some variation in the process that is dependent on the scope of the change being made. This creates two "sub-scenarios".
 
