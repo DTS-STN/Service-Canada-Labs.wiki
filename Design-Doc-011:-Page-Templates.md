@@ -102,8 +102,8 @@ We want to make it as quick and seamless as possible to not only onboard new cli
 
 ### Non-Goals 
 
-* This solution does not describe what the best release process for new content is, that is, whether it should be fully automated (ISR in production) or whether developers should be involved at some minimal level (running a new build)
-* This solution does not address that there is currently no development environment to test out new content releases
+* This solution does not describe what the best release process for new content is, that is, whether it should be fully automated (ISR in production) or whether it should be gated and developers involved at some minimal level (running a new build)
+* This solution does not address that there is currently no staging/development environment to test out new content releases
 
 
 ## Milestones 
