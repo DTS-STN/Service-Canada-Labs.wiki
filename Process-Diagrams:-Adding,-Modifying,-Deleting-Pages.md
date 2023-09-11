@@ -4,7 +4,7 @@ Included here are process diagrams representing how we understand content editor
 
 ## Adding Pages
 
-![addingpages drawio](https://github.com/DTS-STN/Service-Canada-Labs/assets/31868510/f3a10a35-9a56-48b9-ac58-2ce0ec12d47a)
+![addingpages drawio](https://github.com/DTS-STN/Service-Canada-Labs/assets/31868510/8f941a40-172e-482d-a295-36bf8f40b74b)
 
 ## Modifying Pages
 
